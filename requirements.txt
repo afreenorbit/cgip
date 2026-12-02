@@ -1,0 +1,14 @@
+# core (required)
+opencv-contrib-python>=4.8
+numpy>=1.24
+joblib>=1.3
+requests>=2.31          # only for the two download scripts
+
+# optional
+scikit-learn>=1.3       # used for the fusion regressor IF it imports;
+                        # crowdq.forest is a NumPy fallback with the same API
+scipy>=1.10             # only to read ShanghaiTech / Mall .mat annotations
+
+# optional, for the detector comparison only
+# a YOLO-style ONNX model, e.g. yolov8n.onnx, read through cv2.dnn:
+#   scripts/compare_methods.py --yolo models/external/yolov8n.onnx
