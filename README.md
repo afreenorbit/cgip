@@ -1,36 +1,204 @@
-# Crowd counting: a simple demo and a three-method pitch
+# Counting a crowd when you cannot see the people
 
-**Pitch in one line:** Person detectors work well when people are clearly visible. In dense scenes, a density model can estimate the crowd that individual boxes miss.
+**Detectors count the people they can resolve. Crowds do not provide
+resolvable people.** On a packed platform, a person detector reports a half-
+empty scene — and a count based on detections makes a dangerous place look
+calm. This project builds a classical, GPU-free **density estimator** that
+counts by regression instead of by detection, and measures it head-to-head
+against two detectors on the same 150 labelled images.
 
-![Same platform viewed through three methods](pitch_assets/platform_three_way.jpg)
+![The same platform through three methods](pitch_assets/platform_three_way.jpg)
 
-The image shows one platform through the original study's density model, YOLOv8n, and Haar face detector. It is an illustration, not a labeled accuracy test. See [PITCH.md](PITCH.md) for the measured comparison and a short presentation script.
+*One railway platform, three methods. The Haar cascade finds **0** faces.
+YOLOv8n boxes the **20** nearest commuters and misses the queue behind them.
+The density model estimates **86** and puts its heat band on the crowd.
+(Wikimedia Commons, CC BY 2.0 — no ground truth for this image; it shows
+behaviour, not which number is right.)*
 
-## Measured comparison
+| Start here | |
+|---|---|
+| **How the three models perform** | [RESULTS.md](RESULTS.md) |
+| **How it was built and measured** | [METHODOLOGY.md](METHODOLOGY.md) |
+| **The 60-second pitch** | [PITCH.md](PITCH.md) |
+| Full report, ablations, failure analysis | [docs/report.md](docs/report.md) |
 
-The archived study evaluated these three methods on the **same 150 held-out images** from ShanghaiTech B, Mall, FDST, and Beijing-BRT. Mean ground-truth count: **41 people per image**. Frames were resized to 640 pixels and run on one CPU. Lower mean absolute error (MAE) is better.
+---
 
-| Method | What it counts | MAE (people) | Average prediction | Speed |
-|---|---|---:|---:|---:|
-| Density model (tuned) | Estimates people from image regions | **9.39** | 43.7 | 10.7 FPS |
-| YOLOv8n | Detects visible people | 23.81 | 17.5 | 16.8 FPS |
-| Haar cascade | Detects visible frontal faces | 40.13 | 0.9 | 21.9 FPS |
+## The result in one table
 
-**The honest takeaway:** YOLO has the lowest error on sparse scenes with fewer than 15 people (3.44 MAE versus 6.30 for density). The density model leads in the more crowded groups. These are results from the archived study, not a fresh benchmark of the simplified demo. Its models, data split, scripts, and full comparison are in `legacy_crowd_project.zip` (`outputs/comparison/comparison.md` and `scripts/compare_methods.py`).
+Same 150 held-out images, same 640 px width, same CPU, one run
+(`scripts/compare_methods.py`). Ground truth averages **41.0 people** per
+image. `bias` is the mean signed error.
 
-## Run the simple live baseline
+| Model | What it counts | MAE ↓ | bias | predicts | corr | FPS |
+|---|---|---:|---:|---:|---:|---:|
+| **Density model (ours)** | people per region | **9.39** | +2.7 | 43.7 | **0.92** | 10.7 |
+| YOLOv8n | visible people | 23.81 | −23.5 | 17.5 | 0.31 | 16.8 |
+| Haar face cascade | frontal faces | 40.13 | −40.1 | 0.9 | 0.26 | 21.9 |
 
-`face_crowd.py` is a small, explainable **Haar face detector** for a classroom demo. It reads a camera, video, or image; detects frontal faces; then displays a count and LOW / MEDIUM / HIGH label. It does **not** run the archived density model or YOLO.
+Where the truth is 41, YOLOv8n says 17.5 and Haar says **0.9**. Both
+detectors also fail to *rank* the frames (corr 0.31 and 0.26 against 0.92),
+so they cannot even answer "which platform is busier".
+
+**But there is a crossover, and it is the honest headline.** Below ~15 people
+the detector is genuinely better (YOLO MAE **3.44** vs our 6.30). From 15
+people up the ranking flips and never comes back — at 100+ people YOLO is
+wrong by 83%, ours by 20%. The recommendation is *match the method to the
+scene*, not "use ours". Full breakdown in [RESULTS.md](RESULTS.md).
+
+## How it works, in six lines
+
+1. Resize to a fixed 640 px working width, then compute every cue map once:
+   edges (fine + coarse), foreground blobs, texture, fractal dimension, Haar
+   faces, colour.
+2. Split the frame with an **adaptive quadtree** — a node subdivides only when
+   its four candidate children *disagree* about how busy they are, so sky stays
+   coarse and crowds get fine.
+3. Correct for **perspective**, so a distant person is not measured in the same
+   pixels as a near one.
+4. Describe each leaf with **33 features** and map it to a count with a small
+   **random forest**.
+5. Sum the leaves for the frame count; the per-leaf density gives a **heatmap**
+   and LOW / MEDIUM / HIGH **per zone** — not just *how many*, but *where*.
+6. Score all three models in one process on the same frames, and report `bias`
+   and `corr` alongside MAE so a blind method cannot hide.
+
+Per-region statistics come from integral images at half scale, so one more
+region costs ~20 table lookups. That is why the partition can be as fine as
+the scene deserves. Details: [METHODOLOGY.md](METHODOLOGY.md).
+
+## Quickstart
 
 ```powershell
-py -m pip install -r requirements.txt
-py face_crowd.py                    # webcam
-py face_crowd.py photo.jpg          # image
-py face_crowd.py video.mp4          # video
-py face_crowd.py 0 --medium 3 --high 7
-py face_crowd.py photo.jpg --output annotated.jpg --no-display
+python -m pip install -r requirements.txt
 ```
 
-Press **Q** or **Esc** to close the window. Use `--max-frames 100` to limit a video run. No file is saved unless `--output` is given.
+Verify the library with no data and no trained model — **24 invariant checks**
+(leaves tile the frame exactly once, labels sum to the frame count, a straight
+line has fractal dimension 1, a saved model reloads identically, …):
 
-The live count is a count of **detected frontal faces**, not everyone present. Side-facing, covered, distant, and overlapping people may be missed. LOW / MEDIUM / HIGH are thresholds on detections, not a safety or capacity assessment.
+```powershell
+python scripts/selftest.py
+```
+
+Reproduce the full study from scratch:
+
+```powershell
+python scripts/fetch_dataset.py --out data/real
+```
+
+```powershell
+python scripts/fetch_yolo.py
+```
+
+```powershell
+python scripts/train.py --real data/real
+```
+
+```powershell
+python scripts/compare_methods.py
+```
+
+Run the density model on your own images, with heatmap and quadtree overlay:
+
+```powershell
+python scripts/run_image.py my_photo.jpg --out outputs/mine --surface
+```
+
+Run the tiny Haar baseline live on a webcam — the detect → count → alert loop,
+in one file and ~100 lines:
+
+```powershell
+python face_crowd.py
+```
+
+`face_crowd.py` takes a camera index, a video or an image, draws boxes and
+shows a LOW / MEDIUM / HIGH label. Press **Q** or **Esc** to close. It is
+**only** the Haar baseline — it does not run the density model or YOLO. Its
+count is *detected frontal faces*, not everyone present.
+
+| Script | What it does |
+|---|---|
+| `scripts/selftest.py` | 24 invariant checks, no data or model needed |
+| `scripts/fetch_dataset.py` | downloads 750 annotated images (ShanghaiTech B, Mall, FDST, Beijing-BRT) |
+| `scripts/fetch_images.py` | downloads freely licensed crowd photos + `credits.json` |
+| `scripts/fetch_yolo.py` | exports `yolov8n.onnx` for the detector baseline |
+| `scripts/train.py` | trains the fusion regressor (`--real` for real data, else synthetic) |
+| `scripts/benchmark.py` | baselines, ablations, adaptive-vs-grid controls |
+| `scripts/compare_methods.py` | **the three-way comparison** |
+| `scripts/run_image.py` | heatmap, quadtree overlay, adaptive-vs-grid panel, 3D surface |
+| `scripts/run_video.py` | live video path with MOG2 foreground and per-frame error |
+| `scripts/make_figures.py` | report figures |
+| `scripts/make_demo_clip.py` | synthetic clip whose crowd swells and drains, with exact counts |
+| `scripts/supplementary.py` | the follow-up study behind the tuned configuration |
+
+## What is in the repository
+
+```
+crowdq/            the library
+  config.py        every knob in one dataclass (ablations are Config variants)
+  cues.py          preprocessing, cue maps, integral images, region features
+  quadtree.py      adaptive recursive split + the fixed-grid control
+  perspective.py   linear depth weight and homography weight map
+  model.py         fusion regressor wrapper + untrained heuristic fallback
+  forest.py        NumPy random forest / ridge (used when sklearn is absent)
+  datasets.py      synthetic scenes, synthetic video, real dataset loaders
+  training.py      per-region supervision from head points
+  evaluate.py      MAE / MSE / RMSE / NAE / FPS, baselines, ablations
+  detector_baseline.py  Haar faces, HOG+SVM, and any YOLO-style ONNX
+  visualize.py     heatmap, zone colours, panels, 3D density surface
+scripts/           command-line entry points (table above)
+docs/              full report, data requirement specification
+outputs/           measured results, committed as JSON + Markdown
+data/              frozen dataset manifest and photo credits
+face_crowd.py      standalone Haar webcam demo
+```
+
+**This repository is text only (~1.2 MB).** Trained models (20 MB each),
+`yolov8n.onnx` (13 MB), the image datasets (52 MB) and rendered video are
+gitignored and regenerated by the scripts above. `data/real_index.json` is the
+frozen manifest of the exact 600/150 split behind the published numbers, so
+the test set is reproducible even though the images are not committed.
+
+## Honest positioning
+
+Every individual cue here is established work, and adaptive quadtrees already
+exist in deep crowd counting. **The contribution is not a new method** — it is
+a controlled, reproducible comparison: does variance-driven recursive
+splitting beat a fixed grid at equal compute, and what does a fully classical
+pipeline cost and deliver on a CPU?
+
+What this is **not** good for:
+
+- **Safety or capacity decisions.** It is an estimate with a ±9-person average
+  error and a documented ceiling. LOW / MEDIUM / HIGH are thresholds on an
+  estimate, not a safety assessment.
+- **Sparse scenes under ~15 people.** Use a detector — faster *and* more
+  accurate there.
+- **Counts far outside 3–198 people.** The training pool tops out at 198, so
+  denser crowds are extrapolation and come out low.
+- **Accuracy parity with the state of the art.** A deep crowd-*counting*
+  network (MCNN, CSRNet) would beat MAE 9.39, likely by 2–3×. The claim is
+  explainable, GPU-free, and better than every detector we could run —
+  including a real deep one.
+
+Known negative results (a hybrid switch does not work; adaptivity buys less
+than granularity) are recorded in [RESULTS.md](RESULTS.md) §6 rather than
+buried.
+
+## Notes
+
+- `scikit-learn` is used for the forest when it imports; where its compiled
+  extensions cannot load, `crowdq/forest.py` provides a histogram random
+  forest and a ridge regressor in pure NumPy with the same API and saved-model
+  format.
+- **Run a model at the width it was trained at.** Blob counts, corner density
+  and ground area are resolution dependent — the 640 px model run on 960 px
+  frames scores MAE 22.95 instead of 9.39. Every model is saved with a
+  `_config.json` recording its working width, and the scripts load it
+  automatically, so this cannot happen by accident.
+- The still-image foreground cue is a spatial stand-in for MOG2. Train on the
+  same kind of source you will deploy on.
+
+Platform photo: [Nori Norisa, Wikimedia Commons, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Kumagaya_Station_platform_2017-07-05.jpg).
+The four-panel comparison figure was generated by `scripts/compare_methods.py`.
