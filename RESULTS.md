@@ -191,6 +191,11 @@ moved). The committed `outputs/comparison/` keeps the original quiet-run
 timings. **Treat the accuracy columns as reproducible and the FPS columns as
 indicative of relative cost on one machine**, not as absolute throughput.
 
+The qualitative platform figure reproduced too. Regenerated from the
+re-downloaded Wikimedia photo, `scripts/compare_methods.py` again reported
+**density 86.4, YOLOv8n 20 detections, Haar 0 detections** — the three numbers
+the pitch leads with.
+
 A practical note for anyone re-running it: `scikit-learn` must be installed to
 load the shipped `fusion_*.joblib` models — they pickle sklearn estimators.
 See [requirements.txt](requirements.txt).
