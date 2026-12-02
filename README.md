@@ -188,10 +188,13 @@ buried.
 
 ## Notes
 
-- `scikit-learn` is used for the forest when it imports; where its compiled
-  extensions cannot load, `crowdq/forest.py` provides a histogram random
-  forest and a ridge regressor in pure NumPy with the same API and saved-model
-  format.
+- **`scikit-learn` is required to load the shipped models.** The
+  `fusion_*.joblib` files pickle sklearn estimators, so unpickling them needs
+  sklearn installed. `crowdq/forest.py` is a pure-NumPy histogram random forest
+  and ridge regressor with the same API and saved-model format — it is the
+  fallback for *training* where sklearn will not import, but it cannot unpickle
+  a model sklearn produced. To run entirely without sklearn, retrain with
+  `scripts/train.py`.
 - **Run a model at the width it was trained at.** Blob counts, corner density
   and ground area are resolution dependent — the 640 px model run on 960 px
   frames scores MAE 22.95 instead of 9.39. Every model is saved with a

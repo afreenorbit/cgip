@@ -2,13 +2,21 @@
 opencv-contrib-python>=4.8
 numpy>=1.24
 joblib>=1.3
-requests>=2.31          # only for the two download scripts
+requests>=2.31          # only for the download scripts (fetch_dataset, fetch_images)
+
+# required to LOAD a model that was trained with sklearn
+scikit-learn>=1.3       # the shipped fusion_*.joblib files pickle sklearn
+                        # estimators, so loading them needs sklearn installed.
+                        # crowdq/forest.py is a pure-NumPy random forest with the
+                        # same API and saved-model format: it is the fallback for
+                        # TRAINING where sklearn will not import, but it cannot
+                        # unpickle a model sklearn produced. Retrain with
+                        # scripts/train.py if you must run without sklearn.
 
 # optional
-scikit-learn>=1.3       # used for the fusion regressor IF it imports;
-                        # crowdq.forest is a NumPy fallback with the same API
 scipy>=1.10             # only to read ShanghaiTech / Mall .mat annotations
 
 # optional, for the detector comparison only
-# a YOLO-style ONNX model, e.g. yolov8n.onnx, read through cv2.dnn:
-#   scripts/compare_methods.py --yolo models/external/yolov8n.onnx
+ultralytics             # only for scripts/fetch_yolo.py, which exports
+                        # yolov8n.onnx; inference itself uses cv2.dnn, so
+                        # ultralytics is not needed at run time.
