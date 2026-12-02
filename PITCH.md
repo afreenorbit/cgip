@@ -46,7 +46,9 @@ busier", the detectors *guess*. That is the difference between a number you
 can act on and a number you cannot.
 
 Cost: ours runs at **10.7 FPS** against YOLO's 16.8 — on **one CPU, no GPU**.
-We are 1.5× slower and answer a question the detectors cannot.
+We are ~1.5× slower per frame and answer a question the detectors cannot.
+(Throughput is machine-dependent; the accuracy figures reproduce exactly, the
+FPS figures do not — [RESULTS.md §7](RESULTS.md).)
 
 ## 4. The crossover — lead with this, it is what makes the pitch credible
 

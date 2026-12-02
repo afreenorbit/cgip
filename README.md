@@ -36,6 +36,10 @@ image. `bias` is the mean signed error.
 | YOLOv8n | visible people | 23.81 | −23.5 | 17.5 | 0.31 | 16.8 |
 | Haar face cascade | frontal faces | 40.13 | −40.1 | 0.9 | 0.26 | 21.9 |
 
+Accuracy reproduces exactly on a re-run from scratch on another machine; the
+FPS column is machine- and load-dependent and should be read as relative cost
+(see [RESULTS.md §7](RESULTS.md)).
+
 Where the truth is 41, YOLOv8n says 17.5 and Haar says **0.9**. Both
 detectors also fail to *rank* the frames (corr 0.31 and 0.26 against 0.92),
 so they cannot even answer "which platform is busier".

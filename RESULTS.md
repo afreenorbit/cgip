@@ -112,8 +112,10 @@ The detectors are **1.5–2× faster per frame** and answer an easier question
 badly. Everything runs on one CPU-bound process with **no GPU**.
 
 Timings move with machine load — the same code measured 120–200 ms/frame
-while sharing the CPU with the benchmark. Every number here is from one quiet
-run.
+while sharing the CPU with the benchmark, and an independent re-run on another
+machine measured 149.9 ms/frame for the density model (see §7). Every number
+in the table is from one quiet run. **Read these as relative cost on one
+machine, not absolute throughput.**
 
 ## 5. What this is good for
 
@@ -160,7 +162,40 @@ Reported because they constrain what anyone should try next.
    cameras, because one fixed depth weight cannot fit four different camera
    geometries. Texture is worth 1.96 MAE, colour 1.14.
 
-## 7. Honest limits on the whole comparison
+## 7. Reproduction check (2026-12-02)
+
+The comparison was re-run from scratch on a **different machine**, after
+re-downloading all 750 images with `scripts/fetch_dataset.py` and reloading the
+shipped `fusion_tuned` model. **Every accuracy figure reproduced exactly** —
+to the last floating-point digit:
+
+| Model | MAE (published) | MAE (re-run) | corr (published) | corr (re-run) |
+|---|---:|---:|---:|---:|
+| Density (tuned) | 9.39 | **9.39** | 0.9156008 | **0.9156008** |
+| Density (all cues) | 12.27 | **12.27** | 0.8679933 | **0.8679933** |
+| YOLOv8n | 23.81 | **23.81** | 0.3064075 | **0.3064075** |
+| HOG+SVM | 37.27 | **37.27** | 0.0859613 | **0.0859613** |
+| Haar faces | 40.13 | **40.13** | 0.2628786 | **0.2628786** |
+
+The crossover table reproduced identically too (6.30 / 3.44, 6.31 / 7.56,
+7.02 / 14.33, 22.75 / 92.54). That the frozen split in
+`data/real_index.json` yields a test mean of 40.98 — matching the published
+`gt_mean` — confirms the same 150 images were scored.
+
+**The timings did not reproduce, and should not be read as hardware-independent.**
+The re-run measured 149.9 ms/frame for the density model, 140.7 for YOLOv8n,
+46.1 for Haar; the published table says 93.8 / 59.6 / 45.8. Two reasons: a
+different CPU, and the re-run shared the machine with other work, which
+inflates the heavier methods most (YOLO more than doubled while Haar barely
+moved). The committed `outputs/comparison/` keeps the original quiet-run
+timings. **Treat the accuracy columns as reproducible and the FPS columns as
+indicative of relative cost on one machine**, not as absolute throughput.
+
+A practical note for anyone re-running it: `scikit-learn` must be installed to
+load the shipped `fusion_*.joblib` models — they pickle sklearn estimators.
+See [requirements.txt](requirements.txt).
+
+## 8. Honest limits on the whole comparison
 
 - A modern deep crowd-**counting** network (MCNN, CSRNet) would beat MAE 9.39
   on this data, probably by 2–3×. The claim here is **not** parity with the
