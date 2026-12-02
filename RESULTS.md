@@ -157,10 +157,12 @@ Reported because they constrain what anyone should try next.
    10.10), but *coarser* partitions give lower count error regardless — a
    4×4 grid scores 8.37. The adaptive partition earns its place by producing
    an actionable heatmap at a given count accuracy, not by minimising MAE.
-3. **Two cue groups cost accuracy.** The fixed perspective weight and the
-   still-image foreground proxy each *cost* about 1 MAE across a pool of four
-   cameras, because one fixed depth weight cannot fit four different camera
-   geometries. Texture is worth 1.96 MAE, colour 1.14.
+3. **Two cue groups cost accuracy.** The fixed perspective weight *costs*
+   **1.07 MAE** and the still-image foreground proxy **0.64 MAE** across a pool
+   of four cameras, because one fixed depth weight cannot fit four different
+   camera geometries. Texture is worth **1.96 MAE** and colour **1.14**, while
+   fractal (0.09) and the face cue (0.05) barely register. All six figures
+   reproduced exactly on re-run — see §7.
 
 ## 7. Reproduction check (2026-12-02)
 
@@ -195,6 +197,54 @@ The qualitative platform figure reproduced too. Regenerated from the
 re-downloaded Wikimedia photo, `scripts/compare_methods.py` again reported
 **density 86.4, YOLOv8n 20 detections, Haar 0 detections** — the three numbers
 the pitch leads with.
+
+### The full benchmark reproduced too
+
+`scripts/benchmark.py --real data/real` was re-run on the same machine (600
+train / 150 test, 80 trees, 640 px). **All 20 accuracy rows reproduced
+exactly** — MAE, MSE, RMSE, NAE and mean regions per frame, every baseline and
+every ablation. The three results the argument rests on:
+
+| Claim | Published | Re-run |
+|---|---:|---:|
+| adaptive, all cues | 11.77 | **11.77** |
+| fixed grid 16x16 (matched budget) | 12.74 | **12.74** |
+| fixed grid 4x4 | 8.37 | **8.37** |
+| split threshold 0.6 | 9.28 (77.1 regions) | **9.28 (77.1)** |
+| max depth 4 / 5 / 7 | 11.78 / 11.77 / 11.77 | **11.78 / 11.77 / 11.77** |
+
+Cue values, as (ablated MAE − full MAE), so positive means the cue **helps**:
+
+| Cue group | Worth |
+|---|---:|
+| texture | **+1.96** |
+| colour | **+1.14** |
+| fractal | +0.09 |
+| face | +0.05 |
+| foreground (still-image proxy) | **−0.64** (costs accuracy) |
+| perspective (fixed weight) | **−1.07** (costs accuracy) |
+
+The depth sweep is worth reading carefully: depth 5 and 7 give *identical*
+MAE **and identical region counts** (240.8), so the variance criterion stops
+the tree well before the depth cap — the cap is not what is binding. Depth 4
+does bind (100.9 regions) and still scores 11.78, which is the granularity
+point again.
+
+### Why the timing columns of that re-run are not usable
+
+They are not reported here, because the run contains its own disproof:
+`full` and `split thr 0.35` are **the same configuration** (0.35 is the
+default), and they measured **151.6** and **389.6** ms/frame in the same run —
+2.6x apart. On the published quiet run the same pair came out at 121.7 and
+122.8.
+
+One row recorded an absurd **73,942 ms/frame** for `cue: texture+fractal
+only`. That is a measurement artifact, not a slow configuration: the machine
+suspended mid-run and the sleep time was attributed to the frame being timed.
+Re-timing that exact config directly gives a **103.9 ms median — faster than
+`full` at 140.4 ms**, which is what you would expect, since it *disables* two
+cue groups. Nothing can be concluded from timings taken on a machine that may
+sleep; use a quiet, pinned run.
 
 A practical note for anyone re-running it: `scikit-learn` must be installed to
 load the shipped `fusion_*.joblib` models — they pickle sklearn estimators.
