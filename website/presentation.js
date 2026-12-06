@@ -5,6 +5,8 @@ const progress = document.getElementById('deck-progress-fill');
 const notesButton = document.getElementById('notes-toggle');
 const fullButton = document.getElementById('fullscreen-toggle');
 let active = 0;
+let navigationTarget = null;
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
 slides.forEach((slide, index) => {
   const link = document.createElement('a');
@@ -18,6 +20,7 @@ const dotLinks = [...dots.children];
 function setActive(index) {
   if (index === active && dotLinks[index]?.classList.contains('active')) return;
   active = index;
+  slides.forEach((slide, i) => slide.classList.toggle('is-current', i === index));
   dotLinks.forEach((dot, i) => {
     dot.classList.toggle('active', i === index);
     if (i === index) dot.setAttribute('aria-current', 'location');
@@ -34,12 +37,13 @@ function visibleIndex() {
   slides.forEach((slide, i) => { if (slide.getBoundingClientRect().top <= marker) index = i; });
   return index;
 }
-function goTo(index, updateHash = true) {
+function goTo(index, updateHash = true, instant = false) {
   const next = Math.max(0, Math.min(slides.length - 1, index));
   setActive(next);
   const headerHeight = document.querySelector('.site-header').getBoundingClientRect().height;
   const top = window.scrollY + slides[next].getBoundingClientRect().top - headerHeight;
-  window.scrollTo({ top: Math.round(top), behavior: 'instant' });
+  navigationTarget = Math.round(top);
+  window.scrollTo({ top: navigationTarget, behavior: instant || reducedMotion.matches ? 'instant' : 'smooth' });
   if (updateHash) history.replaceState(null, '', `#${slides[next].id}`);
 }
 dotLinks.forEach((dot, index) => dot.addEventListener('click', event => {
@@ -53,12 +57,22 @@ window.addEventListener('hashchange', () => {
 let scrollFrame = 0;
 window.addEventListener('scroll', () => {
   if (scrollFrame) return;
-  scrollFrame = requestAnimationFrame(() => { scrollFrame = 0; setActive(visibleIndex()); });
+  scrollFrame = requestAnimationFrame(() => {
+    scrollFrame = 0;
+    if (navigationTarget !== null) {
+      if (Math.abs(window.scrollY - navigationTarget) < 12) navigationTarget = null;
+      else return;
+    }
+    setActive(visibleIndex());
+  });
 }, { passive: true });
+window.addEventListener('scrollend', () => { navigationTarget = null; setActive(visibleIndex()); });
+window.addEventListener('wheel', () => { navigationTarget = null; }, { passive: true });
+window.addEventListener('touchstart', () => { navigationTarget = null; }, { passive: true });
 setActive(indexFromHash() >= 0 ? indexFromHash() : visibleIndex());
 window.addEventListener('load', () => {
   const index = indexFromHash();
-  if (index >= 0) goTo(index, false);
+  if (index >= 0) goTo(index, false, true);
 }, { once: true });
 
 function move(delta) { goTo(active + delta); }
