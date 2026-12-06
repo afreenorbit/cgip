@@ -14,4 +14,4 @@ The six-view comparisons for all 150 held-out images live in `outputs/showcase/a
 python scripts/build_website_comparisons.py
 ```
 
-The separate [Steps page](steps.html) uses the saved 12-stage walkthrough in `outputs/walkthrough/ours_steps.jpg`.
+The [Steps page](steps.html) uses the saved 12-stage walkthrough in `outputs/walkthrough/ours_steps.jpg`. The [Compare page](compare.html) shows red head dots and the visual output of both CrowdQ variants and all three detector baselines for any held-out image.

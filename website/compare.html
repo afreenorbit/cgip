@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a22">
+  <meta name="description" content="Compare head annotations and the visual outputs of five crowd-counting models on 150 held-out images.">
+  <title>Compare models — CrowdQ</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="comparison.css">
+  <link rel="stylesheet" href="compare-page.css">
+  <script src="compare.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>CROWD<span class="accent">Q</span></span></a>
+    <nav aria-label="Main navigation"><a href="index.html#results">Results</a><a href="steps.html">Steps</a><a href="compare.html" aria-current="page">Compare</a><a href="index.html#explore">Explore images</a><a href="index.html#about">About</a></nav>
+    <a class="header-link" href="https://github.com/afreenorbit/cgip" target="_blank" rel="noreferrer">View source <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <section class="compare-hero wrap">
+      <p class="kicker">SAME IMAGE / EVERY METHOD</p>
+      <h1>What did each model <em>actually see?</em></h1>
+      <p>Select a held-out test image. The first view marks every annotated head with a <span class="red-dot"></span> red dot. The next views show the density regions or detection boxes each method produced on that same image.</p>
+      <div class="compare-key"><span><i class="key-dot"></i> Red dots = annotated heads</span><span><i class="key-region"></i> Coloured regions = estimated density</span><span><i class="key-box"></i> Blue boxes = detections</span></div>
+    </section>
+    <section class="compare-workspace"><div class="wrap">
+      <div class="compare-toolbar"><label>Dataset<select id="compare-source"><option value="all">All datasets</option><option value="Mall">Mall</option><option value="FDST">FDST</option><option value="Beijing_BRT">Beijing-BRT</option><option value="ShanghaiTech_B">ShanghaiTech B</option></select></label><label class="image-select-label">Image<select id="compare-image" aria-label="Test image"></select></label><div class="compare-nav"><button id="previous-image" type="button" aria-label="Previous image">Previous</button><button id="next-image" type="button" aria-label="Next image">Next</button></div></div>
+      <div class="compare-summary"><div><p class="kicker">HELD-OUT TEST IMAGE</p><h2 id="compare-title">Loading image…</h2><span id="compare-position"></span></div><div class="truth-pill"><span>GROUND TRUTH</span><strong id="compare-truth">—</strong><small>annotated people</small></div></div>
+      <div id="compare-grid" class="compare-grid" aria-live="polite"></div>
+      <div class="compare-explainer"><p><strong>How to read this:</strong> The red head dots give the true count. CrowdQ predicts a number per region and sums it; its coloured overlay shows estimated density. YOLOv8n and HOG look for people, while Haar looks for faces. Their count equals the number of boxes they drew.</p><a href="steps.html">See how CrowdQ builds its output ↗</a></div>
+    </div></section>
+  </main>
+  <footer><div class="wrap"><span class="brand">CROWD<span class="accent">Q</span></span><span>Classical crowd density estimation · CGIP mini project</span><a href="index.html#top">Back to home ↑</a></div></footer>
+</body>
+</html>
