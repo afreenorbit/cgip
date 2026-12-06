@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a22">
+  <meta name="description" content="Explore the results of a classical crowd density estimator against person detectors on 150 labeled images.">
+  <title>CrowdQ — Counting beyond detection</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>CROWD<span class="accent">Q</span></span></a>
+    <nav aria-label="Main navigation"><a href="#results">Results</a><a href="#how">How it works</a><a href="#explore">Explore images</a><a href="#about">About</a></nav>
+    <a class="header-link" href="https://github.com/afreenorbit/cgip" target="_blank" rel="noreferrer">View source <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> COMPUTER GRAPHICS & IMAGE PROCESSING · RESEARCH PROJECT</div>
+        <h1>Count the crowd.<br><em>See the density.</em></h1>
+        <p class="hero-lede">When a crowd gets dense, individual people become hard to detect. CrowdQ estimates the number of people across image regions, then turns those estimates into a density map.</p>
+        <div class="hero-actions"><a class="button primary" href="#results">Explore the results</a><a class="button ghost" href="#explore">Browse test images</a></div>
+        <p class="hero-note">Evaluated on 150 held-out images from four public crowd datasets.</p>
+      </div>
+      <figure class="hero-visual">
+        <img src="../pitch_assets/platform_three_way.jpg" alt="Railway platform shown through three crowd counting methods: face detection, person detection, and density estimation.">
+        <figcaption><span class="caption-kicker">THE SAME SCENE, THREE METHODS</span><span>Haar: 0 &nbsp;·&nbsp; YOLO: 20 &nbsp;·&nbsp; CrowdQ: 86 <small>Illustrative public photo; no ground-truth count.</small></span></figcaption>
+      </figure>
+    </section>
+
+    <section class="metrics-band" aria-label="Key results"><div class="wrap metric-grid">
+      <div><strong>9.39</strong><span>people mean absolute error<br><small>CrowdQ tuned model</small></span></div>
+      <div><strong>0.92</strong><span>correlation with truth<br><small>across 150 test images</small></span></div>
+      <div><strong>4</strong><span>independent crowd datasets<br><small>Mall · FDST · BRT · ShanghaiTech</small></span></div>
+      <div><strong>150</strong><span>held-out images<br><small>every head annotated</small></span></div>
+    </div></section>
+
+    <section id="results" class="section wrap">
+      <div class="section-heading"><div><p class="kicker">01 / THE RESULTS</p><h2>Measured against the truth.</h2></div><p>All five methods were evaluated on the same 150 test images at 640 px width. Lower mean absolute error (MAE) is better.</p></div>
+      <div class="result-layout">
+        <div class="chart-panel"><img src="../report/figures/chart_three_way.png" alt="Chart comparing CrowdQ, YOLOv8n and Haar cascade results on the held-out test set." loading="lazy"><p class="panel-note">Source: <a href="../outputs/comparison/comparison.json">comparison.json</a> · Measured on one CPU run; speed varies by machine.</p></div>
+        <div class="result-story"><div class="story-line"><span class="story-index">01</span><div><h3>Density wins as scenes fill up</h3><p>CrowdQ’s tuned model has 9.39 MAE, compared with 23.81 for YOLOv8n and 40.13 for Haar face detection.</p></div></div><div class="story-line"><span class="story-index">02</span><div><h3>Detection wins when it is sparse</h3><p>At 1–15 people, YOLOv8n has 3.44 MAE versus CrowdQ’s 6.30. The best method depends on the scene.</p></div></div><div class="story-line"><span class="story-index">03</span><div><h3>The errors tell the story</h3><p>CrowdQ slightly overcounts (+2.7 bias), while YOLOv8n undercounts by 23.5 people on average.</p></div></div></div>
+      </div>
+      <div class="table-scroll"><table id="method-table"><caption>Comparison of all evaluated methods</caption><thead><tr><th scope="col">Method</th><th scope="col">MAE ↓</th><th scope="col">RMSE ↓</th><th scope="col">Bias</th><th scope="col">Correlation ↑</th><th scope="col">FPS*</th></tr></thead><tbody></tbody></table></div>
+      <p class="table-foot">*FPS is from the original comparison run and depends on the machine. <a href="../RESULTS.md">Read the complete results and caveats</a>.</p>
+    </section>
+
+    <section class="section dark-section" id="crossover"><div class="wrap">
+      <div class="section-heading"><div><p class="kicker">02 / THE CROSSOVER</p><h2>One answer does not fit every crowd.</h2></div><p>We split the test set by its annotated person count. Each bar shows mean absolute error: shorter is better.</p></div>
+      <div id="bucket-chart" class="bucket-chart" aria-label="Mean absolute error by crowd size"></div>
+      <div class="chart-legend"><span><i class="swatch cyan"></i> CrowdQ</span><span><i class="swatch orange"></i> YOLOv8n</span></div>
+    </div></section>
+
+    <section id="how" class="section wrap">
+      <div class="section-heading"><div><p class="kicker">03 / THE METHOD</p><h2>From pixels to people.</h2></div><p>A classical, GPU-free pipeline extracts visual cues, partitions the frame, estimates people in each region, and combines the estimates.</p></div>
+      <div class="process-grid"><article><span>INPUT</span><h3>Read the scene</h3><p>Edges, gradients, texture, and other image cues reveal the structure of a crowd.</p></article><article><span>REGIONS</span><h3>Divide adaptively</h3><p>A quadtree splits areas where visual density changes, giving the model local evidence.</p></article><article><span>ESTIMATE</span><h3>Sum the counts</h3><p>A trained random forest predicts people per region. Those counts form the total and heatmap.</p></article></div>
+      <div class="walkthrough"><img src="../outputs/walkthrough/ours_steps.jpg" alt="Step by step visual walkthrough of the CrowdQ image processing pipeline." loading="lazy"><div><p class="kicker">THE VISUAL WALKTHROUGH</p><h3>Follow one frame through the pipeline.</h3><p>This example shows the input, visual cues, region splitting, and final density estimate.</p><a class="text-link" href="../METHODOLOGY.md">Read the full methodology <span aria-hidden="true">↗</span></a></div></div>
+    </section>
+
+    <section id="explore" class="section explore-section"><div class="wrap">
+      <div class="section-heading"><div><p class="kicker">04 / IMAGE EXPLORER</p><h2>Look at the predictions.</h2></div><p>Browse the held-out test images and compare model counts against annotated truth. Select an image to inspect it.</p></div>
+      <div class="explore-controls"><label>Dataset<select id="source-filter"><option value="all">All datasets</option><option value="Mall">Mall</option><option value="FDST">FDST</option><option value="Beijing_BRT">Beijing-BRT</option><option value="ShanghaiTech_B">ShanghaiTech B</option></select></label><label>Sort by<select id="sort-filter"><option value="truth-desc">Most people</option><option value="truth-asc">Fewest people</option><option value="error-desc">Largest CrowdQ error</option><option value="error-asc">Smallest CrowdQ error</option></select></label><label class="search-label">Find image<input id="search-filter" type="search" placeholder="Filename or dataset"></label><span id="result-count" aria-live="polite"></span></div>
+      <div id="image-grid" class="image-grid"></div>
+      <button class="button more-button" id="load-more" type="button">Show more images</button>
+    </div></section>
+
+    <section id="about" class="section wrap about-section"><div><p class="kicker">05 / PROJECT & DATA</p><h2>Built to be inspected.</h2><p>The annotations mark each person's head with a point. We use the points to count people per image and to train and evaluate each predicted region. The test images are held out from training.</p><div class="about-links"><a href="../README.md">Project README ↗</a><a href="../RESULTS.md">Complete results ↗</a><a href="../METHODOLOGY.md">Methodology ↗</a><a href="../outputs/showcase/per_image.csv">Per-image CSV ↗</a></div></div><figure><img src="../outputs/showcase/regions_and_head_dots.jpg" alt="Image annotated with head dots and CrowdQ regions." loading="lazy"><figcaption>Annotated head points provide the ground truth.</figcaption></figure></section>
+  </main>
+  <footer><div class="wrap"><span class="brand">CROWD<span class="accent">Q</span></span><span>Classical crowd density estimation · CGIP mini project</span><a href="#top">Back to top ↑</a></div></footer>
+
+  <dialog id="image-dialog"><button class="dialog-close" id="dialog-close" type="button" aria-label="Close image details">×</button><div id="dialog-content"></div></dialog>
+</body>
+</html>
