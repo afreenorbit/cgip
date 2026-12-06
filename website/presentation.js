@@ -27,23 +27,41 @@ function setActive(index) {
   progress.style.width = `${(index + 1) / slides.length * 100}%`;
 }
 
-const observer = new IntersectionObserver(entries => {
-  const visible = entries.filter(e => e.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-  if (visible) setActive(slides.indexOf(visible.target));
-}, { rootMargin: '-25% 0px -35% 0px', threshold: [0, .1, .25, .5, .75] });
-slides.forEach(slide => observer.observe(slide));
-setActive(Math.max(0, slides.findIndex(slide => `#${slide.id}` === location.hash)));
-dotLinks.forEach((dot, index) => dot.addEventListener('click', () => setActive(index)));
-window.addEventListener('hashchange', () => {
-  const index = slides.findIndex(slide => `#${slide.id}` === location.hash);
-  if (index >= 0) setActive(index);
-});
-
-function move(delta) {
-  const next = Math.max(0, Math.min(slides.length - 1, active + delta));
-  setActive(next);
-  slides[next].scrollIntoView({ behavior: 'smooth' });
+function indexFromHash() { return slides.findIndex(slide => `#${slide.id}` === location.hash); }
+function visibleIndex() {
+  const marker = Math.min(window.innerHeight * .42, 340);
+  let index = 0;
+  slides.forEach((slide, i) => { if (slide.getBoundingClientRect().top <= marker) index = i; });
+  return index;
 }
+function goTo(index, updateHash = true) {
+  const next = Math.max(0, Math.min(slides.length - 1, index));
+  setActive(next);
+  const headerHeight = document.querySelector('.site-header').getBoundingClientRect().height;
+  const top = window.scrollY + slides[next].getBoundingClientRect().top - headerHeight;
+  window.scrollTo({ top: Math.round(top), behavior: 'instant' });
+  if (updateHash) history.replaceState(null, '', `#${slides[next].id}`);
+}
+dotLinks.forEach((dot, index) => dot.addEventListener('click', event => {
+  event.preventDefault();
+  goTo(index);
+}));
+window.addEventListener('hashchange', () => {
+  const index = indexFromHash();
+  if (index >= 0) goTo(index, false);
+});
+let scrollFrame = 0;
+window.addEventListener('scroll', () => {
+  if (scrollFrame) return;
+  scrollFrame = requestAnimationFrame(() => { scrollFrame = 0; setActive(visibleIndex()); });
+}, { passive: true });
+setActive(indexFromHash() >= 0 ? indexFromHash() : visibleIndex());
+window.addEventListener('load', () => {
+  const index = indexFromHash();
+  if (index >= 0) goTo(index, false);
+}, { once: true });
+
+function move(delta) { goTo(active + delta); }
 function toggleNotes() {
   const on = document.body.classList.toggle('show-speaker-cues');
   notesButton.setAttribute('aria-pressed', String(on));
@@ -56,8 +74,12 @@ notesButton.addEventListener('click', toggleNotes);
 fullButton.addEventListener('click', toggleFullscreen);
 document.addEventListener('keydown', event => {
   if (event.altKey || event.ctrlKey || event.metaKey || /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName || '')) return;
-  if (event.key === 'ArrowRight' || event.key === 'PageDown') { event.preventDefault(); move(1); }
-  if (event.key === 'ArrowLeft' || event.key === 'PageUp') { event.preventDefault(); move(-1); }
+  if (['ArrowRight', 'ArrowDown', 'PageDown'].includes(event.key) || (event.key === ' ' && !event.target.closest?.('button,a'))) {
+    event.preventDefault(); move(1); return;
+  }
+  if (['ArrowLeft', 'ArrowUp', 'PageUp'].includes(event.key)) { event.preventDefault(); move(-1); return; }
+  if (event.key === 'Home') { event.preventDefault(); goTo(0); return; }
+  if (event.key === 'End') { event.preventDefault(); goTo(slides.length - 1); return; }
   if (event.key.toLowerCase() === 'n') toggleNotes();
   if (event.key.toLowerCase() === 'f') toggleFullscreen();
-});
+}, true);
