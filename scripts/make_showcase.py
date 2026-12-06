@@ -12,6 +12,8 @@ face cascade at 640 px, and writes
                                      ground truth | ours | YOLOv8n | HOG | Haar
   outputs/showcase/gallery/          the same panel for 3 images per dataset
                                      (25th / 50th / 75th percentile of true count)
+  outputs/showcase/online/           input | ours | YOLOv8n | HOG | Haar on the
+                                     online photos used in the figures (no truth)
 
 Panel images are not hand-picked: in each band (1-15, 15-30, 30-60, 60+
 people) the image with the median true count is used.
@@ -38,6 +40,14 @@ from crowdq.model import DensityRegressor, config_for
 from crowdq.pipeline import CrowdDensityEstimator
 
 BANDS = [(1, 15, "1-15"), (15, 30, "15-30"), (30, 60, "30-60"), (60, 10 ** 9, "60+")]
+NL = chr(10)
+SAME_IMAGES = ["FDST__17__039.jpg"]          # the image in the "counted once" figure
+ONLINE_IMAGES = [                             # the photos in the README / report figures
+    "Kumagaya_Station_platform_2017_07_05.jpg",
+    "Pedestrians_crossing_the_a_busy_street.jpg",
+    "Crowd_in_the_stadium_seats_watching_the_1904_Olympic_Games.jpg",
+    "Cardiff_Central_railway_station_MMB_26_153362.jpg",
+]
 
 
 def estimator(path):
@@ -63,6 +73,7 @@ def tile(img, lines, width):
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--real", default="data/real")
+    ap.add_argument("--online", default="data/online")
     ap.add_argument("--yolo", default="models/external/yolov8n.onnx")
     ap.add_argument("--out", default="outputs/showcase")
     ap.add_argument("--tile-width", type=int, default=480)
@@ -165,6 +176,45 @@ def main() -> int:
             print(f"gallery {src:<15} {qlab:<8} true={r['true']:>4} ours={float(r['ours_tuned']):6.1f} "
                   f"yolo={r['yolo']:>3} hog={r['hog']:>3} haar={r['haar']:>3}")
     with open(os.path.join(gdir, "gallery.md"), "w", encoding="utf-8") as fh:
+        fh.write(md)
+
+    # every model on the test image used in the "counted once" figure
+    for name in SAME_IMAGES:
+        r = next(r for r in rows if r["image"].endswith("/" + name))
+        out = os.path.join(args.out, f"{os.path.splitext(name)[0]}_all_models.jpg")
+        cv2.imwrite(out, panel(r, args.tile_width), [cv2.IMWRITE_JPEG_QUALITY, 88])
+        print(f"same image {name}: true={r['true']} ours={float(r['ours_tuned']):.1f} yolo={r['yolo']} "
+              f"hog={r['hog']} haar={r['haar']}")
+
+    # every model on the online photos (no ground truth: behaviour only)
+    odir = os.path.join(args.out, "online")
+    os.makedirs(odir, exist_ok=True)
+    md = ("| Photo | Ours | YOLOv8n | HOG + SVM | Haar |" + NL +
+          "|---|---:|---:|---:|---:|" + NL)
+    for name in ONLINE_IMAGES:
+        path = os.path.join(args.online, name)
+        if not os.path.exists(path):
+            continue
+        img = cv2.imread(path)
+        img = cv2.resize(img, (640, round(img.shape[0] * 640 / img.shape[1])), interpolation=cv2.INTER_AREA)
+        res = tuned.estimate(img)
+        tiles = [tile(img, ["input photo", "no ground truth"], args.tile_width),
+                 tile(V.annotate_result(res, "ours: density (tuned)"), None, args.tile_width)]
+        counts = {}
+        for k, label in (("yolo", "YOLOv8n"), ("hog", "HOG + SVM"), ("haar", "Haar faces")):
+            boxes, _ = dets[k].detect(img)
+            counts[k] = len(boxes)
+            tiles.append(tile(dets[k].draw(img, boxes), [label, f"count = {len(boxes)}"], args.tile_width))
+        h = max(t.shape[0] for t in tiles)
+        tiles = [cv2.copyMakeBorder(t, 0, h - t.shape[0], 0, 4, cv2.BORDER_CONSTANT, value=(255, 255, 255))
+                 for t in tiles]
+        stem = os.path.splitext(name)[0][:44]
+        cv2.imwrite(os.path.join(odir, f"{stem}_all_models.jpg"), np.hstack(tiles),
+                    [cv2.IMWRITE_JPEG_QUALITY, 88])
+        md += (f"| `{name}` | {res.total:.1f} | {counts['yolo']} | {counts['hog']} | {counts['haar']} |" + NL)
+        print(f"online {stem:<46} ours={res.total:6.1f} yolo={counts['yolo']:>3} hog={counts['hog']:>3} "
+              f"haar={counts['haar']:>3}")
+    with open(os.path.join(odir, "online.md"), "w", encoding="utf-8") as fh:
         fh.write(md)
     return 0
 

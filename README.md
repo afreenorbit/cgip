@@ -206,6 +206,34 @@ Read honestly:
 ![Beijing_BRT typical](outputs/showcase/gallery/Beijing_BRT_typical.jpg)
 ![Beijing_BRT busier](outputs/showcase/gallery/Beijing_BRT_busier.jpg)
 
+### Photos without ground truth: all four models
+
+These are the free-licence photos used in the figures (`data/online/`). No
+one has marked the heads, so the photos show **how each model behaves**, not
+which number is right.
+
+| Photo | Ours | YOLOv8n | HOG + SVM | Haar |
+|---|---:|---:|---:|---:|
+| Railway platform (Kumagaya) | 86.4 | 20 | 0 | 0 |
+| Busy street crossing | 151.2 | 13 | 4 | 0 |
+| Stadium seats (1904) | 167.4 | 4 | 0 | 0 |
+| Empty platform with a train (Cardiff) | 28.8 | **0** | **0** | **0** |
+
+- On the **platform** and the **stadium**, the detectors see only a handful of
+  people, while ours spreads its estimate over the whole crowd.
+- On the **street**, 151 is probably too high: a lot of the heat sits on shop
+  signs and building fronts, which are textured like a crowd.
+- The **Cardiff** photo is a clear failure for ours. There is nobody on the
+  platform, the three detectors correctly say 0, and ours says 28.8 because the
+  train and station roof are full of edges. Empty but textured scenes are the
+  main weakness of density estimation (see the failure cases in
+  [docs/report.md](docs/report.md)).
+
+![Platform: all models](outputs/showcase/online/Kumagaya_Station_platform_2017_07_05_all_models.jpg)
+![Street: all models](outputs/showcase/online/Pedestrians_crossing_the_a_busy_street_all_models.jpg)
+![Stadium: all models](outputs/showcase/online/Crowd_in_the_stadium_seats_watching_the_1904_all_models.jpg)
+![Empty platform: all models](outputs/showcase/online/Cardiff_Central_railway_station_MMB_26_15336_all_models.jpg)
+
 ### Why a person is counted once, even though regions cut through bodies
 
 ![Regions, head dots and per-region predictions](outputs/showcase/regions_and_head_dots.jpg)
@@ -218,6 +246,12 @@ little. When predicting, the forest outputs fractions (0.3, 1.8, 5.4), and the
 fractions across the regions add up to the frame total. On this test image
 (`FDST__17__039.jpg`) there are 34 dots in 52 regions, the region labels sum
 to exactly 34, and the predictions sum to 30.9.
+
+The same image through all four models (true count 34): ours 30.9, YOLOv8n 22,
+HOG 0, Haar 0. Seen from above, there are no upright full bodies for HOG and
+no frontal faces for Haar.
+
+![Same image, all models](outputs/showcase/FDST__17__039_all_models.jpg)
 
 Reproduce everything in this section (a few minutes):
 
