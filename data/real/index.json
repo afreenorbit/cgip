@@ -1,0 +1,6006 @@
+{
+  "source_repo": "Bach8/crowd-counting-mixed-dataset",
+  "pool": "data/mixed/pool_900/",
+  "items": [
+    {
+      "image": "Beijing_BRT__1-20170308151616.jpg",
+      "points": "Beijing_BRT__1-20170308151616.npy",
+      "count": 28,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170309143811.jpg",
+      "points": "Beijing_BRT__1-20170309143811.npy",
+      "count": 14,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170325134657.jpg",
+      "points": "Beijing_BRT__1-20170325134657.npy",
+      "count": 5,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419092502.jpg",
+      "points": "Beijing_BRT__1-20170419092502.npy",
+      "count": 6,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419092706.jpg",
+      "points": "Beijing_BRT__1-20170419092706.npy",
+      "count": 13,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419092827.jpg",
+      "points": "Beijing_BRT__1-20170419092827.npy",
+      "count": 5,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419093547.jpg",
+      "points": "Beijing_BRT__1-20170419093547.npy",
+      "count": 23,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419093555.jpg",
+      "points": "Beijing_BRT__1-20170419093555.npy",
+      "count": 21,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419093624.jpg",
+      "points": "Beijing_BRT__1-20170419093624.npy",
+      "count": 25,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419093732.jpg",
+      "points": "Beijing_BRT__1-20170419093732.npy",
+      "count": 21,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419093846.jpg",
+      "points": "Beijing_BRT__1-20170419093846.npy",
+      "count": 19,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419093944.jpg",
+      "points": "Beijing_BRT__1-20170419093944.npy",
+      "count": 6,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419094036.jpg",
+      "points": "Beijing_BRT__1-20170419094036.npy",
+      "count": 26,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419094131.jpg",
+      "points": "Beijing_BRT__1-20170419094131.npy",
+      "count": 29,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419094158.jpg",
+      "points": "Beijing_BRT__1-20170419094158.npy",
+      "count": 34,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419094232.jpg",
+      "points": "Beijing_BRT__1-20170419094232.npy",
+      "count": 20,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419094336.jpg",
+      "points": "Beijing_BRT__1-20170419094336.npy",
+      "count": 21,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419094413.jpg",
+      "points": "Beijing_BRT__1-20170419094413.npy",
+      "count": 31,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419094646.jpg",
+      "points": "Beijing_BRT__1-20170419094646.npy",
+      "count": 18,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419095417.jpg",
+      "points": "Beijing_BRT__1-20170419095417.npy",
+      "count": 21,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419095430.jpg",
+      "points": "Beijing_BRT__1-20170419095430.npy",
+      "count": 21,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419102853.jpg",
+      "points": "Beijing_BRT__1-20170419102853.npy",
+      "count": 7,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419103442.jpg",
+      "points": "Beijing_BRT__1-20170419103442.npy",
+      "count": 17,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419103550.jpg",
+      "points": "Beijing_BRT__1-20170419103550.npy",
+      "count": 15,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419103625.jpg",
+      "points": "Beijing_BRT__1-20170419103625.npy",
+      "count": 5,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419103912.jpg",
+      "points": "Beijing_BRT__1-20170419103912.npy",
+      "count": 38,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419104142.jpg",
+      "points": "Beijing_BRT__1-20170419104142.npy",
+      "count": 28,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419104214.jpg",
+      "points": "Beijing_BRT__1-20170419104214.npy",
+      "count": 6,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419135603.jpg",
+      "points": "Beijing_BRT__1-20170419135603.npy",
+      "count": 34,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419135608.jpg",
+      "points": "Beijing_BRT__1-20170419135608.npy",
+      "count": 38,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419135624.jpg",
+      "points": "Beijing_BRT__1-20170419135624.npy",
+      "count": 42,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419135653.jpg",
+      "points": "Beijing_BRT__1-20170419135653.npy",
+      "count": 48,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419135659.jpg",
+      "points": "Beijing_BRT__1-20170419135659.npy",
+      "count": 40,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170419135850.jpg",
+      "points": "Beijing_BRT__1-20170419135850.npy",
+      "count": 14,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170505102539.jpg",
+      "points": "Beijing_BRT__1-20170505102539.npy",
+      "count": 14,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170505102605.jpg",
+      "points": "Beijing_BRT__1-20170505102605.npy",
+      "count": 19,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170505102611.jpg",
+      "points": "Beijing_BRT__1-20170505102611.npy",
+      "count": 13,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170505102626.jpg",
+      "points": "Beijing_BRT__1-20170505102626.npy",
+      "count": 11,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170505104028.jpg",
+      "points": "Beijing_BRT__1-20170505104028.npy",
+      "count": 4,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506103759.jpg",
+      "points": "Beijing_BRT__1-20170506103759.npy",
+      "count": 7,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506104251.jpg",
+      "points": "Beijing_BRT__1-20170506104251.npy",
+      "count": 60,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506104354.jpg",
+      "points": "Beijing_BRT__1-20170506104354.npy",
+      "count": 55,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506104552.jpg",
+      "points": "Beijing_BRT__1-20170506104552.npy",
+      "count": 43,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506104630.jpg",
+      "points": "Beijing_BRT__1-20170506104630.npy",
+      "count": 40,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506104703.jpg",
+      "points": "Beijing_BRT__1-20170506104703.npy",
+      "count": 27,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506104726.jpg",
+      "points": "Beijing_BRT__1-20170506104726.npy",
+      "count": 25,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506105831.jpg",
+      "points": "Beijing_BRT__1-20170506105831.npy",
+      "count": 3,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506115912.jpg",
+      "points": "Beijing_BRT__1-20170506115912.npy",
+      "count": 7,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506130832.jpg",
+      "points": "Beijing_BRT__1-20170506130832.npy",
+      "count": 51,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506134747.jpg",
+      "points": "Beijing_BRT__1-20170506134747.npy",
+      "count": 63,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506135120.jpg",
+      "points": "Beijing_BRT__1-20170506135120.npy",
+      "count": 34,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506135214.jpg",
+      "points": "Beijing_BRT__1-20170506135214.npy",
+      "count": 17,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506140907.jpg",
+      "points": "Beijing_BRT__1-20170506140907.npy",
+      "count": 11,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506142443.jpg",
+      "points": "Beijing_BRT__1-20170506142443.npy",
+      "count": 6,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506152518.jpg",
+      "points": "Beijing_BRT__1-20170506152518.npy",
+      "count": 21,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506154515.jpg",
+      "points": "Beijing_BRT__1-20170506154515.npy",
+      "count": 12,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506155026.jpg",
+      "points": "Beijing_BRT__1-20170506155026.npy",
+      "count": 11,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506155101.jpg",
+      "points": "Beijing_BRT__1-20170506155101.npy",
+      "count": 31,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506155143.jpg",
+      "points": "Beijing_BRT__1-20170506155143.npy",
+      "count": 10,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506155353.jpg",
+      "points": "Beijing_BRT__1-20170506155353.npy",
+      "count": 27,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506155415.jpg",
+      "points": "Beijing_BRT__1-20170506155415.npy",
+      "count": 28,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506161657.jpg",
+      "points": "Beijing_BRT__1-20170506161657.npy",
+      "count": 22,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506162235.jpg",
+      "points": "Beijing_BRT__1-20170506162235.npy",
+      "count": 23,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506162744.jpg",
+      "points": "Beijing_BRT__1-20170506162744.npy",
+      "count": 28,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506163303.jpg",
+      "points": "Beijing_BRT__1-20170506163303.npy",
+      "count": 7,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506163354.jpg",
+      "points": "Beijing_BRT__1-20170506163354.npy",
+      "count": 13,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506164419.jpg",
+      "points": "Beijing_BRT__1-20170506164419.npy",
+      "count": 23,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506164729.jpg",
+      "points": "Beijing_BRT__1-20170506164729.npy",
+      "count": 25,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506164845.jpg",
+      "points": "Beijing_BRT__1-20170506164845.npy",
+      "count": 37,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506165645.jpg",
+      "points": "Beijing_BRT__1-20170506165645.npy",
+      "count": 26,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20170506165745.jpg",
+      "points": "Beijing_BRT__1-20170506165745.npy",
+      "count": 22,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170308153448.jpg",
+      "points": "Beijing_BRT__2-20170308153448.npy",
+      "count": 8,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170325134400.jpg",
+      "points": "Beijing_BRT__2-20170325134400.npy",
+      "count": 11,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170325134403.jpg",
+      "points": "Beijing_BRT__2-20170325134403.npy",
+      "count": 12,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419090249.jpg",
+      "points": "Beijing_BRT__2-20170419090249.npy",
+      "count": 24,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419090255.jpg",
+      "points": "Beijing_BRT__2-20170419090255.npy",
+      "count": 26,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419090258.jpg",
+      "points": "Beijing_BRT__2-20170419090258.npy",
+      "count": 22,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419090301.jpg",
+      "points": "Beijing_BRT__2-20170419090301.npy",
+      "count": 24,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419090306.jpg",
+      "points": "Beijing_BRT__2-20170419090306.npy",
+      "count": 22,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419100315.jpg",
+      "points": "Beijing_BRT__2-20170419100315.npy",
+      "count": 9,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419101026.jpg",
+      "points": "Beijing_BRT__2-20170419101026.npy",
+      "count": 41,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419101030.jpg",
+      "points": "Beijing_BRT__2-20170419101030.npy",
+      "count": 44,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419101033.jpg",
+      "points": "Beijing_BRT__2-20170419101033.npy",
+      "count": 45,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419101038.jpg",
+      "points": "Beijing_BRT__2-20170419101038.npy",
+      "count": 47,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419101045.jpg",
+      "points": "Beijing_BRT__2-20170419101045.npy",
+      "count": 57,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419101059.jpg",
+      "points": "Beijing_BRT__2-20170419101059.npy",
+      "count": 55,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419101114.jpg",
+      "points": "Beijing_BRT__2-20170419101114.npy",
+      "count": 56,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419101121.jpg",
+      "points": "Beijing_BRT__2-20170419101121.npy",
+      "count": 64,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419101252.jpg",
+      "points": "Beijing_BRT__2-20170419101252.npy",
+      "count": 42,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419101301.jpg",
+      "points": "Beijing_BRT__2-20170419101301.npy",
+      "count": 57,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419101356.jpg",
+      "points": "Beijing_BRT__2-20170419101356.npy",
+      "count": 31,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419101405.jpg",
+      "points": "Beijing_BRT__2-20170419101405.npy",
+      "count": 35,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419101435.jpg",
+      "points": "Beijing_BRT__2-20170419101435.npy",
+      "count": 21,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419101550.jpg",
+      "points": "Beijing_BRT__2-20170419101550.npy",
+      "count": 7,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419101714.jpg",
+      "points": "Beijing_BRT__2-20170419101714.npy",
+      "count": 5,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419101749.jpg",
+      "points": "Beijing_BRT__2-20170419101749.npy",
+      "count": 63,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419101813.jpg",
+      "points": "Beijing_BRT__2-20170419101813.npy",
+      "count": 61,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419101837.jpg",
+      "points": "Beijing_BRT__2-20170419101837.npy",
+      "count": 30,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419103325.jpg",
+      "points": "Beijing_BRT__2-20170419103325.npy",
+      "count": 8,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419103611.jpg",
+      "points": "Beijing_BRT__2-20170419103611.npy",
+      "count": 8,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419135136.jpg",
+      "points": "Beijing_BRT__2-20170419135136.npy",
+      "count": 22,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419135139.jpg",
+      "points": "Beijing_BRT__2-20170419135139.npy",
+      "count": 25,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419135141.jpg",
+      "points": "Beijing_BRT__2-20170419135141.npy",
+      "count": 23,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419135143.jpg",
+      "points": "Beijing_BRT__2-20170419135143.npy",
+      "count": 26,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170419135147.jpg",
+      "points": "Beijing_BRT__2-20170419135147.npy",
+      "count": 22,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506124158.jpg",
+      "points": "Beijing_BRT__2-20170506124158.npy",
+      "count": 16,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506124424.jpg",
+      "points": "Beijing_BRT__2-20170506124424.npy",
+      "count": 10,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506124644.jpg",
+      "points": "Beijing_BRT__2-20170506124644.npy",
+      "count": 24,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506124711.jpg",
+      "points": "Beijing_BRT__2-20170506124711.npy",
+      "count": 21,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506124804.jpg",
+      "points": "Beijing_BRT__2-20170506124804.npy",
+      "count": 6,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506125310.jpg",
+      "points": "Beijing_BRT__2-20170506125310.npy",
+      "count": 11,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506125409.jpg",
+      "points": "Beijing_BRT__2-20170506125409.npy",
+      "count": 5,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506150144.jpg",
+      "points": "Beijing_BRT__2-20170506150144.npy",
+      "count": 9,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506151749.jpg",
+      "points": "Beijing_BRT__2-20170506151749.npy",
+      "count": 25,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506151903.jpg",
+      "points": "Beijing_BRT__2-20170506151903.npy",
+      "count": 33,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506171544.jpg",
+      "points": "Beijing_BRT__2-20170506171544.npy",
+      "count": 9,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506191359.jpg",
+      "points": "Beijing_BRT__2-20170506191359.npy",
+      "count": 35,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506192556.jpg",
+      "points": "Beijing_BRT__2-20170506192556.npy",
+      "count": 5,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506192748.jpg",
+      "points": "Beijing_BRT__2-20170506192748.npy",
+      "count": 23,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506192853.jpg",
+      "points": "Beijing_BRT__2-20170506192853.npy",
+      "count": 8,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506192940.jpg",
+      "points": "Beijing_BRT__2-20170506192940.npy",
+      "count": 4,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506193229.jpg",
+      "points": "Beijing_BRT__2-20170506193229.npy",
+      "count": 28,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506193238.jpg",
+      "points": "Beijing_BRT__2-20170506193238.npy",
+      "count": 25,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506193305.jpg",
+      "points": "Beijing_BRT__2-20170506193305.npy",
+      "count": 22,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506193413.jpg",
+      "points": "Beijing_BRT__2-20170506193413.npy",
+      "count": 22,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506193426.jpg",
+      "points": "Beijing_BRT__2-20170506193426.npy",
+      "count": 26,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506193459.jpg",
+      "points": "Beijing_BRT__2-20170506193459.npy",
+      "count": 31,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506193528.jpg",
+      "points": "Beijing_BRT__2-20170506193528.npy",
+      "count": 34,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506193641.jpg",
+      "points": "Beijing_BRT__2-20170506193641.npy",
+      "count": 26,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506193813.jpg",
+      "points": "Beijing_BRT__2-20170506193813.npy",
+      "count": 38,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506193827.jpg",
+      "points": "Beijing_BRT__2-20170506193827.npy",
+      "count": 46,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506194238.jpg",
+      "points": "Beijing_BRT__2-20170506194238.npy",
+      "count": 4,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506211112.jpg",
+      "points": "Beijing_BRT__2-20170506211112.npy",
+      "count": 3,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506211137.jpg",
+      "points": "Beijing_BRT__2-20170506211137.npy",
+      "count": 5,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506212943.jpg",
+      "points": "Beijing_BRT__2-20170506212943.npy",
+      "count": 11,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170506213128.jpg",
+      "points": "Beijing_BRT__2-20170506213128.npy",
+      "count": 22,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507154759.jpg",
+      "points": "Beijing_BRT__2-20170507154759.npy",
+      "count": 18,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507154831.jpg",
+      "points": "Beijing_BRT__2-20170507154831.npy",
+      "count": 18,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507155646.jpg",
+      "points": "Beijing_BRT__2-20170507155646.npy",
+      "count": 18,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507155731.jpg",
+      "points": "Beijing_BRT__2-20170507155731.npy",
+      "count": 22,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507155943.jpg",
+      "points": "Beijing_BRT__2-20170507155943.npy",
+      "count": 31,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507160044.jpg",
+      "points": "Beijing_BRT__2-20170507160044.npy",
+      "count": 8,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507160130.jpg",
+      "points": "Beijing_BRT__2-20170507160130.npy",
+      "count": 16,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507160357.jpg",
+      "points": "Beijing_BRT__2-20170507160357.npy",
+      "count": 33,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507160450.jpg",
+      "points": "Beijing_BRT__2-20170507160450.npy",
+      "count": 4,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507161108.jpg",
+      "points": "Beijing_BRT__2-20170507161108.npy",
+      "count": 19,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507161234.jpg",
+      "points": "Beijing_BRT__2-20170507161234.npy",
+      "count": 27,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507161325.jpg",
+      "points": "Beijing_BRT__2-20170507161325.npy",
+      "count": 18,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507161403.jpg",
+      "points": "Beijing_BRT__2-20170507161403.npy",
+      "count": 12,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507161446.jpg",
+      "points": "Beijing_BRT__2-20170507161446.npy",
+      "count": 20,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507161539.jpg",
+      "points": "Beijing_BRT__2-20170507161539.npy",
+      "count": 29,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507161702.jpg",
+      "points": "Beijing_BRT__2-20170507161702.npy",
+      "count": 22,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507161754.jpg",
+      "points": "Beijing_BRT__2-20170507161754.npy",
+      "count": 14,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507161811.jpg",
+      "points": "Beijing_BRT__2-20170507161811.npy",
+      "count": 17,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507161916.jpg",
+      "points": "Beijing_BRT__2-20170507161916.npy",
+      "count": 33,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507162102.jpg",
+      "points": "Beijing_BRT__2-20170507162102.npy",
+      "count": 7,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507162211.jpg",
+      "points": "Beijing_BRT__2-20170507162211.npy",
+      "count": 4,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507162223.jpg",
+      "points": "Beijing_BRT__2-20170507162223.npy",
+      "count": 14,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507162256.jpg",
+      "points": "Beijing_BRT__2-20170507162256.npy",
+      "count": 21,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__2-20170507162343.jpg",
+      "points": "Beijing_BRT__2-20170507162343.npy",
+      "count": 30,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "train"
+    },
+    {
+      "image": "FDST__11__016.jpg",
+      "points": "FDST__11__016.npy",
+      "count": 27,
+      "source": "FDST",
+      "scene": "11",
+      "split": "train"
+    },
+    {
+      "image": "FDST__11__113.jpg",
+      "points": "FDST__11__113.npy",
+      "count": 28,
+      "source": "FDST",
+      "scene": "11",
+      "split": "train"
+    },
+    {
+      "image": "FDST__11__133.jpg",
+      "points": "FDST__11__133.npy",
+      "count": 28,
+      "source": "FDST",
+      "scene": "11",
+      "split": "train"
+    },
+    {
+      "image": "FDST__12__037.jpg",
+      "points": "FDST__12__037.npy",
+      "count": 23,
+      "source": "FDST",
+      "scene": "12",
+      "split": "train"
+    },
+    {
+      "image": "FDST__12__048.jpg",
+      "points": "FDST__12__048.npy",
+      "count": 23,
+      "source": "FDST",
+      "scene": "12",
+      "split": "train"
+    },
+    {
+      "image": "FDST__12__071.jpg",
+      "points": "FDST__12__071.npy",
+      "count": 21,
+      "source": "FDST",
+      "scene": "12",
+      "split": "train"
+    },
+    {
+      "image": "FDST__13__081.jpg",
+      "points": "FDST__13__081.npy",
+      "count": 25,
+      "source": "FDST",
+      "scene": "13",
+      "split": "train"
+    },
+    {
+      "image": "FDST__13__134.jpg",
+      "points": "FDST__13__134.npy",
+      "count": 26,
+      "source": "FDST",
+      "scene": "13",
+      "split": "train"
+    },
+    {
+      "image": "FDST__13__145.jpg",
+      "points": "FDST__13__145.npy",
+      "count": 26,
+      "source": "FDST",
+      "scene": "13",
+      "split": "train"
+    },
+    {
+      "image": "FDST__18__083.jpg",
+      "points": "FDST__18__083.npy",
+      "count": 13,
+      "source": "FDST",
+      "scene": "18",
+      "split": "train"
+    },
+    {
+      "image": "FDST__18__098.jpg",
+      "points": "FDST__18__098.npy",
+      "count": 12,
+      "source": "FDST",
+      "scene": "18",
+      "split": "train"
+    },
+    {
+      "image": "FDST__18__104.jpg",
+      "points": "FDST__18__104.npy",
+      "count": 15,
+      "source": "FDST",
+      "scene": "18",
+      "split": "train"
+    },
+    {
+      "image": "FDST__18__138.jpg",
+      "points": "FDST__18__138.npy",
+      "count": 16,
+      "source": "FDST",
+      "scene": "18",
+      "split": "train"
+    },
+    {
+      "image": "FDST__18__146.jpg",
+      "points": "FDST__18__146.npy",
+      "count": 18,
+      "source": "FDST",
+      "scene": "18",
+      "split": "train"
+    },
+    {
+      "image": "FDST__1__048.jpg",
+      "points": "FDST__1__048.npy",
+      "count": 27,
+      "source": "FDST",
+      "scene": "1",
+      "split": "train"
+    },
+    {
+      "image": "FDST__1__072.jpg",
+      "points": "FDST__1__072.npy",
+      "count": 27,
+      "source": "FDST",
+      "scene": "1",
+      "split": "train"
+    },
+    {
+      "image": "FDST__1__116.jpg",
+      "points": "FDST__1__116.npy",
+      "count": 27,
+      "source": "FDST",
+      "scene": "1",
+      "split": "train"
+    },
+    {
+      "image": "FDST__21__051.jpg",
+      "points": "FDST__21__051.npy",
+      "count": 25,
+      "source": "FDST",
+      "scene": "21",
+      "split": "train"
+    },
+    {
+      "image": "FDST__21__087.jpg",
+      "points": "FDST__21__087.npy",
+      "count": 25,
+      "source": "FDST",
+      "scene": "21",
+      "split": "train"
+    },
+    {
+      "image": "FDST__21__130.jpg",
+      "points": "FDST__21__130.npy",
+      "count": 23,
+      "source": "FDST",
+      "scene": "21",
+      "split": "train"
+    },
+    {
+      "image": "FDST__23__079.jpg",
+      "points": "FDST__23__079.npy",
+      "count": 31,
+      "source": "FDST",
+      "scene": "23",
+      "split": "train"
+    },
+    {
+      "image": "FDST__23__127.jpg",
+      "points": "FDST__23__127.npy",
+      "count": 35,
+      "source": "FDST",
+      "scene": "23",
+      "split": "train"
+    },
+    {
+      "image": "FDST__23__137.jpg",
+      "points": "FDST__23__137.npy",
+      "count": 35,
+      "source": "FDST",
+      "scene": "23",
+      "split": "train"
+    },
+    {
+      "image": "FDST__26__027.jpg",
+      "points": "FDST__26__027.npy",
+      "count": 17,
+      "source": "FDST",
+      "scene": "26",
+      "split": "train"
+    },
+    {
+      "image": "FDST__26__038.jpg",
+      "points": "FDST__26__038.npy",
+      "count": 17,
+      "source": "FDST",
+      "scene": "26",
+      "split": "train"
+    },
+    {
+      "image": "FDST__26__047.jpg",
+      "points": "FDST__26__047.npy",
+      "count": 18,
+      "source": "FDST",
+      "scene": "26",
+      "split": "train"
+    },
+    {
+      "image": "FDST__26__086.jpg",
+      "points": "FDST__26__086.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "26",
+      "split": "train"
+    },
+    {
+      "image": "FDST__26__111.jpg",
+      "points": "FDST__26__111.npy",
+      "count": 19,
+      "source": "FDST",
+      "scene": "26",
+      "split": "train"
+    },
+    {
+      "image": "FDST__27__001.jpg",
+      "points": "FDST__27__001.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "27",
+      "split": "train"
+    },
+    {
+      "image": "FDST__27__007.jpg",
+      "points": "FDST__27__007.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "27",
+      "split": "train"
+    },
+    {
+      "image": "FDST__27__019.jpg",
+      "points": "FDST__27__019.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "27",
+      "split": "train"
+    },
+    {
+      "image": "FDST__27__026.jpg",
+      "points": "FDST__27__026.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "27",
+      "split": "train"
+    },
+    {
+      "image": "FDST__27__068.jpg",
+      "points": "FDST__27__068.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "27",
+      "split": "train"
+    },
+    {
+      "image": "FDST__28__048.jpg",
+      "points": "FDST__28__048.npy",
+      "count": 22,
+      "source": "FDST",
+      "scene": "28",
+      "split": "train"
+    },
+    {
+      "image": "FDST__28__080.jpg",
+      "points": "FDST__28__080.npy",
+      "count": 22,
+      "source": "FDST",
+      "scene": "28",
+      "split": "train"
+    },
+    {
+      "image": "FDST__28__087.jpg",
+      "points": "FDST__28__087.npy",
+      "count": 22,
+      "source": "FDST",
+      "scene": "28",
+      "split": "train"
+    },
+    {
+      "image": "FDST__2__001.jpg",
+      "points": "FDST__2__001.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "2",
+      "split": "train"
+    },
+    {
+      "image": "FDST__2__007.jpg",
+      "points": "FDST__2__007.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "2",
+      "split": "train"
+    },
+    {
+      "image": "FDST__2__038.jpg",
+      "points": "FDST__2__038.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "2",
+      "split": "train"
+    },
+    {
+      "image": "FDST__31__021.jpg",
+      "points": "FDST__31__021.npy",
+      "count": 16,
+      "source": "FDST",
+      "scene": "31",
+      "split": "train"
+    },
+    {
+      "image": "FDST__31__034.jpg",
+      "points": "FDST__31__034.npy",
+      "count": 18,
+      "source": "FDST",
+      "scene": "31",
+      "split": "train"
+    },
+    {
+      "image": "FDST__31__065.jpg",
+      "points": "FDST__31__065.npy",
+      "count": 17,
+      "source": "FDST",
+      "scene": "31",
+      "split": "train"
+    },
+    {
+      "image": "FDST__31__116.jpg",
+      "points": "FDST__31__116.npy",
+      "count": 15,
+      "source": "FDST",
+      "scene": "31",
+      "split": "train"
+    },
+    {
+      "image": "FDST__31__141.jpg",
+      "points": "FDST__31__141.npy",
+      "count": 15,
+      "source": "FDST",
+      "scene": "31",
+      "split": "train"
+    },
+    {
+      "image": "FDST__32__030.jpg",
+      "points": "FDST__32__030.npy",
+      "count": 18,
+      "source": "FDST",
+      "scene": "32",
+      "split": "train"
+    },
+    {
+      "image": "FDST__32__065.jpg",
+      "points": "FDST__32__065.npy",
+      "count": 18,
+      "source": "FDST",
+      "scene": "32",
+      "split": "train"
+    },
+    {
+      "image": "FDST__32__090.jpg",
+      "points": "FDST__32__090.npy",
+      "count": 18,
+      "source": "FDST",
+      "scene": "32",
+      "split": "train"
+    },
+    {
+      "image": "FDST__32__100.jpg",
+      "points": "FDST__32__100.npy",
+      "count": 17,
+      "source": "FDST",
+      "scene": "32",
+      "split": "train"
+    },
+    {
+      "image": "FDST__32__146.jpg",
+      "points": "FDST__32__146.npy",
+      "count": 17,
+      "source": "FDST",
+      "scene": "32",
+      "split": "train"
+    },
+    {
+      "image": "FDST__36__023.jpg",
+      "points": "FDST__36__023.npy",
+      "count": 14,
+      "source": "FDST",
+      "scene": "36",
+      "split": "train"
+    },
+    {
+      "image": "FDST__36__096.jpg",
+      "points": "FDST__36__096.npy",
+      "count": 16,
+      "source": "FDST",
+      "scene": "36",
+      "split": "train"
+    },
+    {
+      "image": "FDST__36__114.jpg",
+      "points": "FDST__36__114.npy",
+      "count": 18,
+      "source": "FDST",
+      "scene": "36",
+      "split": "train"
+    },
+    {
+      "image": "FDST__36__125.jpg",
+      "points": "FDST__36__125.npy",
+      "count": 18,
+      "source": "FDST",
+      "scene": "36",
+      "split": "train"
+    },
+    {
+      "image": "FDST__36__142.jpg",
+      "points": "FDST__36__142.npy",
+      "count": 18,
+      "source": "FDST",
+      "scene": "36",
+      "split": "train"
+    },
+    {
+      "image": "FDST__38__003.jpg",
+      "points": "FDST__38__003.npy",
+      "count": 12,
+      "source": "FDST",
+      "scene": "38",
+      "split": "train"
+    },
+    {
+      "image": "FDST__38__059.jpg",
+      "points": "FDST__38__059.npy",
+      "count": 12,
+      "source": "FDST",
+      "scene": "38",
+      "split": "train"
+    },
+    {
+      "image": "FDST__38__090.jpg",
+      "points": "FDST__38__090.npy",
+      "count": 12,
+      "source": "FDST",
+      "scene": "38",
+      "split": "train"
+    },
+    {
+      "image": "FDST__38__115.jpg",
+      "points": "FDST__38__115.npy",
+      "count": 13,
+      "source": "FDST",
+      "scene": "38",
+      "split": "train"
+    },
+    {
+      "image": "FDST__3__003.jpg",
+      "points": "FDST__3__003.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "3",
+      "split": "train"
+    },
+    {
+      "image": "FDST__3__055.jpg",
+      "points": "FDST__3__055.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "3",
+      "split": "train"
+    },
+    {
+      "image": "FDST__3__061.jpg",
+      "points": "FDST__3__061.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "3",
+      "split": "train"
+    },
+    {
+      "image": "FDST__3__122.jpg",
+      "points": "FDST__3__122.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "3",
+      "split": "train"
+    },
+    {
+      "image": "FDST__3__132.jpg",
+      "points": "FDST__3__132.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "3",
+      "split": "train"
+    },
+    {
+      "image": "FDST__41__029.jpg",
+      "points": "FDST__41__029.npy",
+      "count": 16,
+      "source": "FDST",
+      "scene": "41",
+      "split": "train"
+    },
+    {
+      "image": "FDST__41__041.jpg",
+      "points": "FDST__41__041.npy",
+      "count": 15,
+      "source": "FDST",
+      "scene": "41",
+      "split": "train"
+    },
+    {
+      "image": "FDST__41__102.jpg",
+      "points": "FDST__41__102.npy",
+      "count": 15,
+      "source": "FDST",
+      "scene": "41",
+      "split": "train"
+    },
+    {
+      "image": "FDST__41__136.jpg",
+      "points": "FDST__41__136.npy",
+      "count": 13,
+      "source": "FDST",
+      "scene": "41",
+      "split": "train"
+    },
+    {
+      "image": "FDST__42__024.jpg",
+      "points": "FDST__42__024.npy",
+      "count": 10,
+      "source": "FDST",
+      "scene": "42",
+      "split": "train"
+    },
+    {
+      "image": "FDST__42__050.jpg",
+      "points": "FDST__42__050.npy",
+      "count": 12,
+      "source": "FDST",
+      "scene": "42",
+      "split": "train"
+    },
+    {
+      "image": "FDST__42__083.jpg",
+      "points": "FDST__42__083.npy",
+      "count": 12,
+      "source": "FDST",
+      "scene": "42",
+      "split": "train"
+    },
+    {
+      "image": "FDST__42__122.jpg",
+      "points": "FDST__42__122.npy",
+      "count": 12,
+      "source": "FDST",
+      "scene": "42",
+      "split": "train"
+    },
+    {
+      "image": "FDST__43__021.jpg",
+      "points": "FDST__43__021.npy",
+      "count": 12,
+      "source": "FDST",
+      "scene": "43",
+      "split": "train"
+    },
+    {
+      "image": "FDST__43__029.jpg",
+      "points": "FDST__43__029.npy",
+      "count": 12,
+      "source": "FDST",
+      "scene": "43",
+      "split": "train"
+    },
+    {
+      "image": "FDST__43__037.jpg",
+      "points": "FDST__43__037.npy",
+      "count": 13,
+      "source": "FDST",
+      "scene": "43",
+      "split": "train"
+    },
+    {
+      "image": "FDST__43__064.jpg",
+      "points": "FDST__43__064.npy",
+      "count": 16,
+      "source": "FDST",
+      "scene": "43",
+      "split": "train"
+    },
+    {
+      "image": "FDST__46__012.jpg",
+      "points": "FDST__46__012.npy",
+      "count": 14,
+      "source": "FDST",
+      "scene": "46",
+      "split": "train"
+    },
+    {
+      "image": "FDST__46__047.jpg",
+      "points": "FDST__46__047.npy",
+      "count": 16,
+      "source": "FDST",
+      "scene": "46",
+      "split": "train"
+    },
+    {
+      "image": "FDST__46__068.jpg",
+      "points": "FDST__46__068.npy",
+      "count": 16,
+      "source": "FDST",
+      "scene": "46",
+      "split": "train"
+    },
+    {
+      "image": "FDST__46__135.jpg",
+      "points": "FDST__46__135.npy",
+      "count": 13,
+      "source": "FDST",
+      "scene": "46",
+      "split": "train"
+    },
+    {
+      "image": "FDST__48__050.jpg",
+      "points": "FDST__48__050.npy",
+      "count": 17,
+      "source": "FDST",
+      "scene": "48",
+      "split": "train"
+    },
+    {
+      "image": "FDST__48__089.jpg",
+      "points": "FDST__48__089.npy",
+      "count": 14,
+      "source": "FDST",
+      "scene": "48",
+      "split": "train"
+    },
+    {
+      "image": "FDST__48__116.jpg",
+      "points": "FDST__48__116.npy",
+      "count": 14,
+      "source": "FDST",
+      "scene": "48",
+      "split": "train"
+    },
+    {
+      "image": "FDST__48__126.jpg",
+      "points": "FDST__48__126.npy",
+      "count": 15,
+      "source": "FDST",
+      "scene": "48",
+      "split": "train"
+    },
+    {
+      "image": "FDST__53__029.jpg",
+      "points": "FDST__53__029.npy",
+      "count": 40,
+      "source": "FDST",
+      "scene": "53",
+      "split": "train"
+    },
+    {
+      "image": "FDST__53__079.jpg",
+      "points": "FDST__53__079.npy",
+      "count": 35,
+      "source": "FDST",
+      "scene": "53",
+      "split": "train"
+    },
+    {
+      "image": "FDST__53__122.jpg",
+      "points": "FDST__53__122.npy",
+      "count": 35,
+      "source": "FDST",
+      "scene": "53",
+      "split": "train"
+    },
+    {
+      "image": "FDST__56__037.jpg",
+      "points": "FDST__56__037.npy",
+      "count": 30,
+      "source": "FDST",
+      "scene": "56",
+      "split": "train"
+    },
+    {
+      "image": "FDST__56__101.jpg",
+      "points": "FDST__56__101.npy",
+      "count": 31,
+      "source": "FDST",
+      "scene": "56",
+      "split": "train"
+    },
+    {
+      "image": "FDST__56__150.jpg",
+      "points": "FDST__56__150.npy",
+      "count": 31,
+      "source": "FDST",
+      "scene": "56",
+      "split": "train"
+    },
+    {
+      "image": "FDST__57__003.jpg",
+      "points": "FDST__57__003.npy",
+      "count": 31,
+      "source": "FDST",
+      "scene": "57",
+      "split": "train"
+    },
+    {
+      "image": "FDST__57__039.jpg",
+      "points": "FDST__57__039.npy",
+      "count": 34,
+      "source": "FDST",
+      "scene": "57",
+      "split": "train"
+    },
+    {
+      "image": "FDST__57__121.jpg",
+      "points": "FDST__57__121.npy",
+      "count": 38,
+      "source": "FDST",
+      "scene": "57",
+      "split": "train"
+    },
+    {
+      "image": "FDST__58__001.jpg",
+      "points": "FDST__58__001.npy",
+      "count": 53,
+      "source": "FDST",
+      "scene": "58",
+      "split": "train"
+    },
+    {
+      "image": "FDST__58__006.jpg",
+      "points": "FDST__58__006.npy",
+      "count": 54,
+      "source": "FDST",
+      "scene": "58",
+      "split": "train"
+    },
+    {
+      "image": "FDST__58__013.jpg",
+      "points": "FDST__58__013.npy",
+      "count": 55,
+      "source": "FDST",
+      "scene": "58",
+      "split": "train"
+    },
+    {
+      "image": "FDST__58__019.jpg",
+      "points": "FDST__58__019.npy",
+      "count": 51,
+      "source": "FDST",
+      "scene": "58",
+      "split": "train"
+    },
+    {
+      "image": "FDST__58__054.jpg",
+      "points": "FDST__58__054.npy",
+      "count": 51,
+      "source": "FDST",
+      "scene": "58",
+      "split": "train"
+    },
+    {
+      "image": "FDST__58__070.jpg",
+      "points": "FDST__58__070.npy",
+      "count": 52,
+      "source": "FDST",
+      "scene": "58",
+      "split": "train"
+    },
+    {
+      "image": "FDST__58__075.jpg",
+      "points": "FDST__58__075.npy",
+      "count": 53,
+      "source": "FDST",
+      "scene": "58",
+      "split": "train"
+    },
+    {
+      "image": "FDST__58__081.jpg",
+      "points": "FDST__58__081.npy",
+      "count": 52,
+      "source": "FDST",
+      "scene": "58",
+      "split": "train"
+    },
+    {
+      "image": "FDST__58__087.jpg",
+      "points": "FDST__58__087.npy",
+      "count": 54,
+      "source": "FDST",
+      "scene": "58",
+      "split": "train"
+    },
+    {
+      "image": "FDST__58__094.jpg",
+      "points": "FDST__58__094.npy",
+      "count": 54,
+      "source": "FDST",
+      "scene": "58",
+      "split": "train"
+    },
+    {
+      "image": "FDST__58__101.jpg",
+      "points": "FDST__58__101.npy",
+      "count": 53,
+      "source": "FDST",
+      "scene": "58",
+      "split": "train"
+    },
+    {
+      "image": "FDST__58__109.jpg",
+      "points": "FDST__58__109.npy",
+      "count": 52,
+      "source": "FDST",
+      "scene": "58",
+      "split": "train"
+    },
+    {
+      "image": "FDST__58__114.jpg",
+      "points": "FDST__58__114.npy",
+      "count": 52,
+      "source": "FDST",
+      "scene": "58",
+      "split": "train"
+    },
+    {
+      "image": "FDST__58__119.jpg",
+      "points": "FDST__58__119.npy",
+      "count": 53,
+      "source": "FDST",
+      "scene": "58",
+      "split": "train"
+    },
+    {
+      "image": "FDST__58__126.jpg",
+      "points": "FDST__58__126.npy",
+      "count": 54,
+      "source": "FDST",
+      "scene": "58",
+      "split": "train"
+    },
+    {
+      "image": "FDST__58__131.jpg",
+      "points": "FDST__58__131.npy",
+      "count": 54,
+      "source": "FDST",
+      "scene": "58",
+      "split": "train"
+    },
+    {
+      "image": "FDST__58__138.jpg",
+      "points": "FDST__58__138.npy",
+      "count": 53,
+      "source": "FDST",
+      "scene": "58",
+      "split": "train"
+    },
+    {
+      "image": "FDST__58__143.jpg",
+      "points": "FDST__58__143.npy",
+      "count": 54,
+      "source": "FDST",
+      "scene": "58",
+      "split": "train"
+    },
+    {
+      "image": "FDST__58__149.jpg",
+      "points": "FDST__58__149.npy",
+      "count": 51,
+      "source": "FDST",
+      "scene": "58",
+      "split": "train"
+    },
+    {
+      "image": "FDST__61__070.jpg",
+      "points": "FDST__61__070.npy",
+      "count": 31,
+      "source": "FDST",
+      "scene": "61",
+      "split": "train"
+    },
+    {
+      "image": "FDST__61__078.jpg",
+      "points": "FDST__61__078.npy",
+      "count": 31,
+      "source": "FDST",
+      "scene": "61",
+      "split": "train"
+    },
+    {
+      "image": "FDST__61__095.jpg",
+      "points": "FDST__61__095.npy",
+      "count": 30,
+      "source": "FDST",
+      "scene": "61",
+      "split": "train"
+    },
+    {
+      "image": "FDST__62__069.jpg",
+      "points": "FDST__62__069.npy",
+      "count": 27,
+      "source": "FDST",
+      "scene": "62",
+      "split": "train"
+    },
+    {
+      "image": "FDST__62__091.jpg",
+      "points": "FDST__62__091.npy",
+      "count": 27,
+      "source": "FDST",
+      "scene": "62",
+      "split": "train"
+    },
+    {
+      "image": "FDST__62__140.jpg",
+      "points": "FDST__62__140.npy",
+      "count": 30,
+      "source": "FDST",
+      "scene": "62",
+      "split": "train"
+    },
+    {
+      "image": "FDST__63__098.jpg",
+      "points": "FDST__63__098.npy",
+      "count": 36,
+      "source": "FDST",
+      "scene": "63",
+      "split": "train"
+    },
+    {
+      "image": "FDST__63__115.jpg",
+      "points": "FDST__63__115.npy",
+      "count": 35,
+      "source": "FDST",
+      "scene": "63",
+      "split": "train"
+    },
+    {
+      "image": "FDST__63__148.jpg",
+      "points": "FDST__63__148.npy",
+      "count": 35,
+      "source": "FDST",
+      "scene": "63",
+      "split": "train"
+    },
+    {
+      "image": "FDST__66__023.jpg",
+      "points": "FDST__66__023.npy",
+      "count": 39,
+      "source": "FDST",
+      "scene": "66",
+      "split": "train"
+    },
+    {
+      "image": "FDST__66__085.jpg",
+      "points": "FDST__66__085.npy",
+      "count": 36,
+      "source": "FDST",
+      "scene": "66",
+      "split": "train"
+    },
+    {
+      "image": "FDST__66__099.jpg",
+      "points": "FDST__66__099.npy",
+      "count": 36,
+      "source": "FDST",
+      "scene": "66",
+      "split": "train"
+    },
+    {
+      "image": "FDST__67__016.jpg",
+      "points": "FDST__67__016.npy",
+      "count": 38,
+      "source": "FDST",
+      "scene": "67",
+      "split": "train"
+    },
+    {
+      "image": "FDST__67__088.jpg",
+      "points": "FDST__67__088.npy",
+      "count": 32,
+      "source": "FDST",
+      "scene": "67",
+      "split": "train"
+    },
+    {
+      "image": "FDST__67__121.jpg",
+      "points": "FDST__67__121.npy",
+      "count": 29,
+      "source": "FDST",
+      "scene": "67",
+      "split": "train"
+    },
+    {
+      "image": "FDST__68__019.jpg",
+      "points": "FDST__68__019.npy",
+      "count": 29,
+      "source": "FDST",
+      "scene": "68",
+      "split": "train"
+    },
+    {
+      "image": "FDST__68__062.jpg",
+      "points": "FDST__68__062.npy",
+      "count": 33,
+      "source": "FDST",
+      "scene": "68",
+      "split": "train"
+    },
+    {
+      "image": "FDST__68__124.jpg",
+      "points": "FDST__68__124.npy",
+      "count": 39,
+      "source": "FDST",
+      "scene": "68",
+      "split": "train"
+    },
+    {
+      "image": "FDST__6__061.jpg",
+      "points": "FDST__6__061.npy",
+      "count": 31,
+      "source": "FDST",
+      "scene": "6",
+      "split": "train"
+    },
+    {
+      "image": "FDST__6__077.jpg",
+      "points": "FDST__6__077.npy",
+      "count": 33,
+      "source": "FDST",
+      "scene": "6",
+      "split": "train"
+    },
+    {
+      "image": "FDST__6__122.jpg",
+      "points": "FDST__6__122.npy",
+      "count": 34,
+      "source": "FDST",
+      "scene": "6",
+      "split": "train"
+    },
+    {
+      "image": "FDST__71__003.jpg",
+      "points": "FDST__71__003.npy",
+      "count": 17,
+      "source": "FDST",
+      "scene": "71",
+      "split": "train"
+    },
+    {
+      "image": "FDST__71__008.jpg",
+      "points": "FDST__71__008.npy",
+      "count": 17,
+      "source": "FDST",
+      "scene": "71",
+      "split": "train"
+    },
+    {
+      "image": "FDST__71__015.jpg",
+      "points": "FDST__71__015.npy",
+      "count": 19,
+      "source": "FDST",
+      "scene": "71",
+      "split": "train"
+    },
+    {
+      "image": "FDST__71__022.jpg",
+      "points": "FDST__71__022.npy",
+      "count": 19,
+      "source": "FDST",
+      "scene": "71",
+      "split": "train"
+    },
+    {
+      "image": "FDST__73__138.jpg",
+      "points": "FDST__73__138.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "73",
+      "split": "train"
+    },
+    {
+      "image": "FDST__73__143.jpg",
+      "points": "FDST__73__143.npy",
+      "count": 19,
+      "source": "FDST",
+      "scene": "73",
+      "split": "train"
+    },
+    {
+      "image": "FDST__73__148.jpg",
+      "points": "FDST__73__148.npy",
+      "count": 19,
+      "source": "FDST",
+      "scene": "73",
+      "split": "train"
+    },
+    {
+      "image": "FDST__76__085.jpg",
+      "points": "FDST__76__085.npy",
+      "count": 26,
+      "source": "FDST",
+      "scene": "76",
+      "split": "train"
+    },
+    {
+      "image": "FDST__76__114.jpg",
+      "points": "FDST__76__114.npy",
+      "count": 26,
+      "source": "FDST",
+      "scene": "76",
+      "split": "train"
+    },
+    {
+      "image": "FDST__76__139.jpg",
+      "points": "FDST__76__139.npy",
+      "count": 25,
+      "source": "FDST",
+      "scene": "76",
+      "split": "train"
+    },
+    {
+      "image": "FDST__77__018.jpg",
+      "points": "FDST__77__018.npy",
+      "count": 24,
+      "source": "FDST",
+      "scene": "77",
+      "split": "train"
+    },
+    {
+      "image": "FDST__77__123.jpg",
+      "points": "FDST__77__123.npy",
+      "count": 31,
+      "source": "FDST",
+      "scene": "77",
+      "split": "train"
+    },
+    {
+      "image": "FDST__77__137.jpg",
+      "points": "FDST__77__137.npy",
+      "count": 31,
+      "source": "FDST",
+      "scene": "77",
+      "split": "train"
+    },
+    {
+      "image": "FDST__7__044.jpg",
+      "points": "FDST__7__044.npy",
+      "count": 34,
+      "source": "FDST",
+      "scene": "7",
+      "split": "train"
+    },
+    {
+      "image": "FDST__7__111.jpg",
+      "points": "FDST__7__111.npy",
+      "count": 31,
+      "source": "FDST",
+      "scene": "7",
+      "split": "train"
+    },
+    {
+      "image": "FDST__7__143.jpg",
+      "points": "FDST__7__143.npy",
+      "count": 31,
+      "source": "FDST",
+      "scene": "7",
+      "split": "train"
+    },
+    {
+      "image": "FDST__83__037.jpg",
+      "points": "FDST__83__037.npy",
+      "count": 24,
+      "source": "FDST",
+      "scene": "83",
+      "split": "train"
+    },
+    {
+      "image": "FDST__83__051.jpg",
+      "points": "FDST__83__051.npy",
+      "count": 22,
+      "source": "FDST",
+      "scene": "83",
+      "split": "train"
+    },
+    {
+      "image": "FDST__83__095.jpg",
+      "points": "FDST__83__095.npy",
+      "count": 23,
+      "source": "FDST",
+      "scene": "83",
+      "split": "train"
+    },
+    {
+      "image": "FDST__86__006.jpg",
+      "points": "FDST__86__006.npy",
+      "count": 19,
+      "source": "FDST",
+      "scene": "86",
+      "split": "train"
+    },
+    {
+      "image": "FDST__86__013.jpg",
+      "points": "FDST__86__013.npy",
+      "count": 19,
+      "source": "FDST",
+      "scene": "86",
+      "split": "train"
+    },
+    {
+      "image": "FDST__86__025.jpg",
+      "points": "FDST__86__025.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "86",
+      "split": "train"
+    },
+    {
+      "image": "FDST__86__038.jpg",
+      "points": "FDST__86__038.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "86",
+      "split": "train"
+    },
+    {
+      "image": "FDST__87__005.jpg",
+      "points": "FDST__87__005.npy",
+      "count": 23,
+      "source": "FDST",
+      "scene": "87",
+      "split": "train"
+    },
+    {
+      "image": "FDST__87__010.jpg",
+      "points": "FDST__87__010.npy",
+      "count": 23,
+      "source": "FDST",
+      "scene": "87",
+      "split": "train"
+    },
+    {
+      "image": "FDST__87__137.jpg",
+      "points": "FDST__87__137.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "87",
+      "split": "train"
+    },
+    {
+      "image": "FDST__88__003.jpg",
+      "points": "FDST__88__003.npy",
+      "count": 18,
+      "source": "FDST",
+      "scene": "88",
+      "split": "train"
+    },
+    {
+      "image": "FDST__88__015.jpg",
+      "points": "FDST__88__015.npy",
+      "count": 19,
+      "source": "FDST",
+      "scene": "88",
+      "split": "train"
+    },
+    {
+      "image": "FDST__88__023.jpg",
+      "points": "FDST__88__023.npy",
+      "count": 19,
+      "source": "FDST",
+      "scene": "88",
+      "split": "train"
+    },
+    {
+      "image": "FDST__88__033.jpg",
+      "points": "FDST__88__033.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "88",
+      "split": "train"
+    },
+    {
+      "image": "FDST__8__013.jpg",
+      "points": "FDST__8__013.npy",
+      "count": 29,
+      "source": "FDST",
+      "scene": "8",
+      "split": "train"
+    },
+    {
+      "image": "FDST__8__051.jpg",
+      "points": "FDST__8__051.npy",
+      "count": 29,
+      "source": "FDST",
+      "scene": "8",
+      "split": "train"
+    },
+    {
+      "image": "FDST__8__144.jpg",
+      "points": "FDST__8__144.npy",
+      "count": 29,
+      "source": "FDST",
+      "scene": "8",
+      "split": "train"
+    },
+    {
+      "image": "FDST__91__030.jpg",
+      "points": "FDST__91__030.npy",
+      "count": 27,
+      "source": "FDST",
+      "scene": "91",
+      "split": "train"
+    },
+    {
+      "image": "FDST__91__038.jpg",
+      "points": "FDST__91__038.npy",
+      "count": 26,
+      "source": "FDST",
+      "scene": "91",
+      "split": "train"
+    },
+    {
+      "image": "FDST__91__127.jpg",
+      "points": "FDST__91__127.npy",
+      "count": 36,
+      "source": "FDST",
+      "scene": "91",
+      "split": "train"
+    },
+    {
+      "image": "FDST__92__001.jpg",
+      "points": "FDST__92__001.npy",
+      "count": 36,
+      "source": "FDST",
+      "scene": "92",
+      "split": "train"
+    },
+    {
+      "image": "FDST__92__041.jpg",
+      "points": "FDST__92__041.npy",
+      "count": 35,
+      "source": "FDST",
+      "scene": "92",
+      "split": "train"
+    },
+    {
+      "image": "FDST__92__072.jpg",
+      "points": "FDST__92__072.npy",
+      "count": 33,
+      "source": "FDST",
+      "scene": "92",
+      "split": "train"
+    },
+    {
+      "image": "FDST__96__007.jpg",
+      "points": "FDST__96__007.npy",
+      "count": 28,
+      "source": "FDST",
+      "scene": "96",
+      "split": "train"
+    },
+    {
+      "image": "FDST__96__045.jpg",
+      "points": "FDST__96__045.npy",
+      "count": 26,
+      "source": "FDST",
+      "scene": "96",
+      "split": "train"
+    },
+    {
+      "image": "FDST__96__101.jpg",
+      "points": "FDST__96__101.npy",
+      "count": 29,
+      "source": "FDST",
+      "scene": "96",
+      "split": "train"
+    },
+    {
+      "image": "FDST__97__080.jpg",
+      "points": "FDST__97__080.npy",
+      "count": 24,
+      "source": "FDST",
+      "scene": "97",
+      "split": "train"
+    },
+    {
+      "image": "FDST__97__100.jpg",
+      "points": "FDST__97__100.npy",
+      "count": 27,
+      "source": "FDST",
+      "scene": "97",
+      "split": "train"
+    },
+    {
+      "image": "FDST__97__110.jpg",
+      "points": "FDST__97__110.npy",
+      "count": 27,
+      "source": "FDST",
+      "scene": "97",
+      "split": "train"
+    },
+    {
+      "image": "FDST__98__052.jpg",
+      "points": "FDST__98__052.npy",
+      "count": 24,
+      "source": "FDST",
+      "scene": "98",
+      "split": "train"
+    },
+    {
+      "image": "FDST__98__059.jpg",
+      "points": "FDST__98__059.npy",
+      "count": 25,
+      "source": "FDST",
+      "scene": "98",
+      "split": "train"
+    },
+    {
+      "image": "FDST__98__086.jpg",
+      "points": "FDST__98__086.npy",
+      "count": 27,
+      "source": "FDST",
+      "scene": "98",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000008.jpg",
+      "points": "Mall__seq_000008.npy",
+      "count": 27,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000019.jpg",
+      "points": "Mall__seq_000019.npy",
+      "count": 36,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000047.jpg",
+      "points": "Mall__seq_000047.npy",
+      "count": 17,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000059.jpg",
+      "points": "Mall__seq_000059.npy",
+      "count": 20,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000069.jpg",
+      "points": "Mall__seq_000069.npy",
+      "count": 20,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000078.jpg",
+      "points": "Mall__seq_000078.npy",
+      "count": 18,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000087.jpg",
+      "points": "Mall__seq_000087.npy",
+      "count": 16,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000093.jpg",
+      "points": "Mall__seq_000093.npy",
+      "count": 16,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000100.jpg",
+      "points": "Mall__seq_000100.npy",
+      "count": 31,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000104.jpg",
+      "points": "Mall__seq_000104.npy",
+      "count": 33,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000110.jpg",
+      "points": "Mall__seq_000110.npy",
+      "count": 20,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000122.jpg",
+      "points": "Mall__seq_000122.npy",
+      "count": 26,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000148.jpg",
+      "points": "Mall__seq_000148.npy",
+      "count": 19,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000155.jpg",
+      "points": "Mall__seq_000155.npy",
+      "count": 20,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000161.jpg",
+      "points": "Mall__seq_000161.npy",
+      "count": 20,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000172.jpg",
+      "points": "Mall__seq_000172.npy",
+      "count": 19,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000177.jpg",
+      "points": "Mall__seq_000177.npy",
+      "count": 17,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000198.jpg",
+      "points": "Mall__seq_000198.npy",
+      "count": 24,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000207.jpg",
+      "points": "Mall__seq_000207.npy",
+      "count": 24,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000214.jpg",
+      "points": "Mall__seq_000214.npy",
+      "count": 20,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000223.jpg",
+      "points": "Mall__seq_000223.npy",
+      "count": 22,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000231.jpg",
+      "points": "Mall__seq_000231.npy",
+      "count": 20,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000245.jpg",
+      "points": "Mall__seq_000245.npy",
+      "count": 20,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000250.jpg",
+      "points": "Mall__seq_000250.npy",
+      "count": 15,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000275.jpg",
+      "points": "Mall__seq_000275.npy",
+      "count": 29,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000282.jpg",
+      "points": "Mall__seq_000282.npy",
+      "count": 22,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000287.jpg",
+      "points": "Mall__seq_000287.npy",
+      "count": 22,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000298.jpg",
+      "points": "Mall__seq_000298.npy",
+      "count": 29,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000302.jpg",
+      "points": "Mall__seq_000302.npy",
+      "count": 25,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000311.jpg",
+      "points": "Mall__seq_000311.npy",
+      "count": 20,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000326.jpg",
+      "points": "Mall__seq_000326.npy",
+      "count": 18,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000333.jpg",
+      "points": "Mall__seq_000333.npy",
+      "count": 19,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000340.jpg",
+      "points": "Mall__seq_000340.npy",
+      "count": 23,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000350.jpg",
+      "points": "Mall__seq_000350.npy",
+      "count": 33,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000357.jpg",
+      "points": "Mall__seq_000357.npy",
+      "count": 32,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000371.jpg",
+      "points": "Mall__seq_000371.npy",
+      "count": 34,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000405.jpg",
+      "points": "Mall__seq_000405.npy",
+      "count": 44,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000416.jpg",
+      "points": "Mall__seq_000416.npy",
+      "count": 34,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000426.jpg",
+      "points": "Mall__seq_000426.npy",
+      "count": 32,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000437.jpg",
+      "points": "Mall__seq_000437.npy",
+      "count": 39,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000446.jpg",
+      "points": "Mall__seq_000446.npy",
+      "count": 48,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000452.jpg",
+      "points": "Mall__seq_000452.npy",
+      "count": 49,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000459.jpg",
+      "points": "Mall__seq_000459.npy",
+      "count": 31,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000468.jpg",
+      "points": "Mall__seq_000468.npy",
+      "count": 29,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000479.jpg",
+      "points": "Mall__seq_000479.npy",
+      "count": 29,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000492.jpg",
+      "points": "Mall__seq_000492.npy",
+      "count": 34,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000497.jpg",
+      "points": "Mall__seq_000497.npy",
+      "count": 30,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000501.jpg",
+      "points": "Mall__seq_000501.npy",
+      "count": 26,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000508.jpg",
+      "points": "Mall__seq_000508.npy",
+      "count": 26,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000516.jpg",
+      "points": "Mall__seq_000516.npy",
+      "count": 34,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000523.jpg",
+      "points": "Mall__seq_000523.npy",
+      "count": 33,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000530.jpg",
+      "points": "Mall__seq_000530.npy",
+      "count": 22,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000541.jpg",
+      "points": "Mall__seq_000541.npy",
+      "count": 32,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000552.jpg",
+      "points": "Mall__seq_000552.npy",
+      "count": 25,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000575.jpg",
+      "points": "Mall__seq_000575.npy",
+      "count": 23,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000596.jpg",
+      "points": "Mall__seq_000596.npy",
+      "count": 25,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000606.jpg",
+      "points": "Mall__seq_000606.npy",
+      "count": 29,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000612.jpg",
+      "points": "Mall__seq_000612.npy",
+      "count": 42,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000619.jpg",
+      "points": "Mall__seq_000619.npy",
+      "count": 43,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000625.jpg",
+      "points": "Mall__seq_000625.npy",
+      "count": 42,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000630.jpg",
+      "points": "Mall__seq_000630.npy",
+      "count": 32,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000640.jpg",
+      "points": "Mall__seq_000640.npy",
+      "count": 37,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000653.jpg",
+      "points": "Mall__seq_000653.npy",
+      "count": 33,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000664.jpg",
+      "points": "Mall__seq_000664.npy",
+      "count": 25,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000705.jpg",
+      "points": "Mall__seq_000705.npy",
+      "count": 34,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000710.jpg",
+      "points": "Mall__seq_000710.npy",
+      "count": 41,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000725.jpg",
+      "points": "Mall__seq_000725.npy",
+      "count": 42,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000730.jpg",
+      "points": "Mall__seq_000730.npy",
+      "count": 43,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000736.jpg",
+      "points": "Mall__seq_000736.npy",
+      "count": 39,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000769.jpg",
+      "points": "Mall__seq_000769.npy",
+      "count": 26,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000781.jpg",
+      "points": "Mall__seq_000781.npy",
+      "count": 35,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000787.jpg",
+      "points": "Mall__seq_000787.npy",
+      "count": 27,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000800.jpg",
+      "points": "Mall__seq_000800.npy",
+      "count": 29,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000816.jpg",
+      "points": "Mall__seq_000816.npy",
+      "count": 37,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000823.jpg",
+      "points": "Mall__seq_000823.npy",
+      "count": 30,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000843.jpg",
+      "points": "Mall__seq_000843.npy",
+      "count": 29,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000849.jpg",
+      "points": "Mall__seq_000849.npy",
+      "count": 32,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000855.jpg",
+      "points": "Mall__seq_000855.npy",
+      "count": 31,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000860.jpg",
+      "points": "Mall__seq_000860.npy",
+      "count": 36,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000867.jpg",
+      "points": "Mall__seq_000867.npy",
+      "count": 36,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000874.jpg",
+      "points": "Mall__seq_000874.npy",
+      "count": 28,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000886.jpg",
+      "points": "Mall__seq_000886.npy",
+      "count": 32,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000900.jpg",
+      "points": "Mall__seq_000900.npy",
+      "count": 39,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000917.jpg",
+      "points": "Mall__seq_000917.npy",
+      "count": 37,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000932.jpg",
+      "points": "Mall__seq_000932.npy",
+      "count": 30,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000948.jpg",
+      "points": "Mall__seq_000948.npy",
+      "count": 38,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000958.jpg",
+      "points": "Mall__seq_000958.npy",
+      "count": 46,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000964.jpg",
+      "points": "Mall__seq_000964.npy",
+      "count": 53,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000970.jpg",
+      "points": "Mall__seq_000970.npy",
+      "count": 47,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000975.jpg",
+      "points": "Mall__seq_000975.npy",
+      "count": 37,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_000999.jpg",
+      "points": "Mall__seq_000999.npy",
+      "count": 36,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001001.jpg",
+      "points": "Mall__seq_001001.npy",
+      "count": 38,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001009.jpg",
+      "points": "Mall__seq_001009.npy",
+      "count": 27,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001029.jpg",
+      "points": "Mall__seq_001029.npy",
+      "count": 37,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001047.jpg",
+      "points": "Mall__seq_001047.npy",
+      "count": 25,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001059.jpg",
+      "points": "Mall__seq_001059.npy",
+      "count": 30,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001072.jpg",
+      "points": "Mall__seq_001072.npy",
+      "count": 33,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001082.jpg",
+      "points": "Mall__seq_001082.npy",
+      "count": 28,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001088.jpg",
+      "points": "Mall__seq_001088.npy",
+      "count": 20,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001096.jpg",
+      "points": "Mall__seq_001096.npy",
+      "count": 26,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001104.jpg",
+      "points": "Mall__seq_001104.npy",
+      "count": 27,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001117.jpg",
+      "points": "Mall__seq_001117.npy",
+      "count": 30,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001127.jpg",
+      "points": "Mall__seq_001127.npy",
+      "count": 31,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001142.jpg",
+      "points": "Mall__seq_001142.npy",
+      "count": 33,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001149.jpg",
+      "points": "Mall__seq_001149.npy",
+      "count": 44,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001154.jpg",
+      "points": "Mall__seq_001154.npy",
+      "count": 42,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001164.jpg",
+      "points": "Mall__seq_001164.npy",
+      "count": 35,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001182.jpg",
+      "points": "Mall__seq_001182.npy",
+      "count": 23,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001199.jpg",
+      "points": "Mall__seq_001199.npy",
+      "count": 28,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001216.jpg",
+      "points": "Mall__seq_001216.npy",
+      "count": 23,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001229.jpg",
+      "points": "Mall__seq_001229.npy",
+      "count": 39,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001235.jpg",
+      "points": "Mall__seq_001235.npy",
+      "count": 32,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001240.jpg",
+      "points": "Mall__seq_001240.npy",
+      "count": 30,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001247.jpg",
+      "points": "Mall__seq_001247.npy",
+      "count": 25,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001259.jpg",
+      "points": "Mall__seq_001259.npy",
+      "count": 29,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001285.jpg",
+      "points": "Mall__seq_001285.npy",
+      "count": 38,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001291.jpg",
+      "points": "Mall__seq_001291.npy",
+      "count": 31,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001297.jpg",
+      "points": "Mall__seq_001297.npy",
+      "count": 31,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001315.jpg",
+      "points": "Mall__seq_001315.npy",
+      "count": 34,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001324.jpg",
+      "points": "Mall__seq_001324.npy",
+      "count": 35,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001329.jpg",
+      "points": "Mall__seq_001329.npy",
+      "count": 27,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001343.jpg",
+      "points": "Mall__seq_001343.npy",
+      "count": 19,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001358.jpg",
+      "points": "Mall__seq_001358.npy",
+      "count": 29,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001363.jpg",
+      "points": "Mall__seq_001363.npy",
+      "count": 25,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001371.jpg",
+      "points": "Mall__seq_001371.npy",
+      "count": 19,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001378.jpg",
+      "points": "Mall__seq_001378.npy",
+      "count": 19,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001397.jpg",
+      "points": "Mall__seq_001397.npy",
+      "count": 25,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001410.jpg",
+      "points": "Mall__seq_001410.npy",
+      "count": 33,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001419.jpg",
+      "points": "Mall__seq_001419.npy",
+      "count": 38,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001429.jpg",
+      "points": "Mall__seq_001429.npy",
+      "count": 40,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001439.jpg",
+      "points": "Mall__seq_001439.npy",
+      "count": 34,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001449.jpg",
+      "points": "Mall__seq_001449.npy",
+      "count": 36,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001456.jpg",
+      "points": "Mall__seq_001456.npy",
+      "count": 43,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001471.jpg",
+      "points": "Mall__seq_001471.npy",
+      "count": 32,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001482.jpg",
+      "points": "Mall__seq_001482.npy",
+      "count": 27,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001489.jpg",
+      "points": "Mall__seq_001489.npy",
+      "count": 35,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001500.jpg",
+      "points": "Mall__seq_001500.npy",
+      "count": 45,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001502.jpg",
+      "points": "Mall__seq_001502.npy",
+      "count": 45,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001507.jpg",
+      "points": "Mall__seq_001507.npy",
+      "count": 41,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001515.jpg",
+      "points": "Mall__seq_001515.npy",
+      "count": 37,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001523.jpg",
+      "points": "Mall__seq_001523.npy",
+      "count": 33,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001532.jpg",
+      "points": "Mall__seq_001532.npy",
+      "count": 33,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001540.jpg",
+      "points": "Mall__seq_001540.npy",
+      "count": 37,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001558.jpg",
+      "points": "Mall__seq_001558.npy",
+      "count": 47,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001573.jpg",
+      "points": "Mall__seq_001573.npy",
+      "count": 22,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001590.jpg",
+      "points": "Mall__seq_001590.npy",
+      "count": 32,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001608.jpg",
+      "points": "Mall__seq_001608.npy",
+      "count": 35,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001626.jpg",
+      "points": "Mall__seq_001626.npy",
+      "count": 40,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001635.jpg",
+      "points": "Mall__seq_001635.npy",
+      "count": 44,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001653.jpg",
+      "points": "Mall__seq_001653.npy",
+      "count": 44,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001658.jpg",
+      "points": "Mall__seq_001658.npy",
+      "count": 40,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001663.jpg",
+      "points": "Mall__seq_001663.npy",
+      "count": 33,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001669.jpg",
+      "points": "Mall__seq_001669.npy",
+      "count": 27,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001683.jpg",
+      "points": "Mall__seq_001683.npy",
+      "count": 30,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001694.jpg",
+      "points": "Mall__seq_001694.npy",
+      "count": 25,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001699.jpg",
+      "points": "Mall__seq_001699.npy",
+      "count": 20,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001706.jpg",
+      "points": "Mall__seq_001706.npy",
+      "count": 27,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001718.jpg",
+      "points": "Mall__seq_001718.npy",
+      "count": 36,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001724.jpg",
+      "points": "Mall__seq_001724.npy",
+      "count": 28,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001729.jpg",
+      "points": "Mall__seq_001729.npy",
+      "count": 32,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001737.jpg",
+      "points": "Mall__seq_001737.npy",
+      "count": 28,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001748.jpg",
+      "points": "Mall__seq_001748.npy",
+      "count": 33,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001753.jpg",
+      "points": "Mall__seq_001753.npy",
+      "count": 30,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001760.jpg",
+      "points": "Mall__seq_001760.npy",
+      "count": 39,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001771.jpg",
+      "points": "Mall__seq_001771.npy",
+      "count": 35,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001787.jpg",
+      "points": "Mall__seq_001787.npy",
+      "count": 31,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001800.jpg",
+      "points": "Mall__seq_001800.npy",
+      "count": 38,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001802.jpg",
+      "points": "Mall__seq_001802.npy",
+      "count": 38,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001812.jpg",
+      "points": "Mall__seq_001812.npy",
+      "count": 43,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001818.jpg",
+      "points": "Mall__seq_001818.npy",
+      "count": 31,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001830.jpg",
+      "points": "Mall__seq_001830.npy",
+      "count": 29,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001852.jpg",
+      "points": "Mall__seq_001852.npy",
+      "count": 33,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001864.jpg",
+      "points": "Mall__seq_001864.npy",
+      "count": 31,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001871.jpg",
+      "points": "Mall__seq_001871.npy",
+      "count": 30,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001888.jpg",
+      "points": "Mall__seq_001888.npy",
+      "count": 26,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001893.jpg",
+      "points": "Mall__seq_001893.npy",
+      "count": 27,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001902.jpg",
+      "points": "Mall__seq_001902.npy",
+      "count": 34,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001908.jpg",
+      "points": "Mall__seq_001908.npy",
+      "count": 33,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001935.jpg",
+      "points": "Mall__seq_001935.npy",
+      "count": 28,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001942.jpg",
+      "points": "Mall__seq_001942.npy",
+      "count": 25,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001951.jpg",
+      "points": "Mall__seq_001951.npy",
+      "count": 32,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001971.jpg",
+      "points": "Mall__seq_001971.npy",
+      "count": 29,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001982.jpg",
+      "points": "Mall__seq_001982.npy",
+      "count": 34,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001988.jpg",
+      "points": "Mall__seq_001988.npy",
+      "count": 26,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "Mall__seq_001995.jpg",
+      "points": "Mall__seq_001995.npy",
+      "count": 29,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_102.jpg",
+      "points": "ShanghaiTech_B__IMG_102.npy",
+      "count": 27,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_102",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_104.jpg",
+      "points": "ShanghaiTech_B__IMG_104.npy",
+      "count": 31,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_104",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_105.jpg",
+      "points": "ShanghaiTech_B__IMG_105.npy",
+      "count": 129,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_105",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_106.jpg",
+      "points": "ShanghaiTech_B__IMG_106.npy",
+      "count": 132,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_106",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_107.jpg",
+      "points": "ShanghaiTech_B__IMG_107.npy",
+      "count": 117,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_107",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_109.jpg",
+      "points": "ShanghaiTech_B__IMG_109.npy",
+      "count": 89,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_109",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_11.jpg",
+      "points": "ShanghaiTech_B__IMG_11.npy",
+      "count": 139,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_11",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_110.jpg",
+      "points": "ShanghaiTech_B__IMG_110.npy",
+      "count": 31,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_110",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_111.jpg",
+      "points": "ShanghaiTech_B__IMG_111.npy",
+      "count": 146,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_111",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_112.jpg",
+      "points": "ShanghaiTech_B__IMG_112.npy",
+      "count": 90,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_112",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_113.jpg",
+      "points": "ShanghaiTech_B__IMG_113.npy",
+      "count": 106,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_113",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_114.jpg",
+      "points": "ShanghaiTech_B__IMG_114.npy",
+      "count": 87,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_114",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_115.jpg",
+      "points": "ShanghaiTech_B__IMG_115.npy",
+      "count": 70,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_115",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_116.jpg",
+      "points": "ShanghaiTech_B__IMG_116.npy",
+      "count": 168,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_116",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_118.jpg",
+      "points": "ShanghaiTech_B__IMG_118.npy",
+      "count": 59,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_118",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_12.jpg",
+      "points": "ShanghaiTech_B__IMG_12.npy",
+      "count": 100,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_12",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_121.jpg",
+      "points": "ShanghaiTech_B__IMG_121.npy",
+      "count": 42,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_121",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_122.jpg",
+      "points": "ShanghaiTech_B__IMG_122.npy",
+      "count": 43,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_122",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_123.jpg",
+      "points": "ShanghaiTech_B__IMG_123.npy",
+      "count": 155,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_123",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_125.jpg",
+      "points": "ShanghaiTech_B__IMG_125.npy",
+      "count": 28,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_125",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_126.jpg",
+      "points": "ShanghaiTech_B__IMG_126.npy",
+      "count": 107,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_126",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_127.jpg",
+      "points": "ShanghaiTech_B__IMG_127.npy",
+      "count": 53,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_127",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_128.jpg",
+      "points": "ShanghaiTech_B__IMG_128.npy",
+      "count": 41,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_128",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_129.jpg",
+      "points": "ShanghaiTech_B__IMG_129.npy",
+      "count": 146,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_129",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_13.jpg",
+      "points": "ShanghaiTech_B__IMG_13.npy",
+      "count": 117,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_13",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_130.jpg",
+      "points": "ShanghaiTech_B__IMG_130.npy",
+      "count": 50,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_130",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_132.jpg",
+      "points": "ShanghaiTech_B__IMG_132.npy",
+      "count": 118,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_132",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_134.jpg",
+      "points": "ShanghaiTech_B__IMG_134.npy",
+      "count": 151,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_134",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_136.jpg",
+      "points": "ShanghaiTech_B__IMG_136.npy",
+      "count": 174,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_136",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_138.jpg",
+      "points": "ShanghaiTech_B__IMG_138.npy",
+      "count": 104,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_138",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_139.jpg",
+      "points": "ShanghaiTech_B__IMG_139.npy",
+      "count": 58,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_139",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_141.jpg",
+      "points": "ShanghaiTech_B__IMG_141.npy",
+      "count": 151,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_141",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_144.jpg",
+      "points": "ShanghaiTech_B__IMG_144.npy",
+      "count": 26,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_144",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_145.jpg",
+      "points": "ShanghaiTech_B__IMG_145.npy",
+      "count": 188,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_145",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_149.jpg",
+      "points": "ShanghaiTech_B__IMG_149.npy",
+      "count": 111,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_149",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_150.jpg",
+      "points": "ShanghaiTech_B__IMG_150.npy",
+      "count": 99,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_150",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_152.jpg",
+      "points": "ShanghaiTech_B__IMG_152.npy",
+      "count": 40,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_152",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_155.jpg",
+      "points": "ShanghaiTech_B__IMG_155.npy",
+      "count": 148,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_155",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_158.jpg",
+      "points": "ShanghaiTech_B__IMG_158.npy",
+      "count": 12,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_158",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_159.jpg",
+      "points": "ShanghaiTech_B__IMG_159.npy",
+      "count": 136,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_159",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_16.jpg",
+      "points": "ShanghaiTech_B__IMG_16.npy",
+      "count": 42,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_16",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_160.jpg",
+      "points": "ShanghaiTech_B__IMG_160.npy",
+      "count": 153,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_160",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_161.jpg",
+      "points": "ShanghaiTech_B__IMG_161.npy",
+      "count": 49,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_161",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_163.jpg",
+      "points": "ShanghaiTech_B__IMG_163.npy",
+      "count": 166,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_163",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_164.jpg",
+      "points": "ShanghaiTech_B__IMG_164.npy",
+      "count": 122,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_164",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_165.jpg",
+      "points": "ShanghaiTech_B__IMG_165.npy",
+      "count": 27,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_165",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_170.jpg",
+      "points": "ShanghaiTech_B__IMG_170.npy",
+      "count": 150,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_170",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_171.jpg",
+      "points": "ShanghaiTech_B__IMG_171.npy",
+      "count": 15,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_171",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_172.jpg",
+      "points": "ShanghaiTech_B__IMG_172.npy",
+      "count": 142,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_172",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_173.jpg",
+      "points": "ShanghaiTech_B__IMG_173.npy",
+      "count": 42,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_173",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_174.jpg",
+      "points": "ShanghaiTech_B__IMG_174.npy",
+      "count": 173,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_174",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_177.jpg",
+      "points": "ShanghaiTech_B__IMG_177.npy",
+      "count": 96,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_177",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_178.jpg",
+      "points": "ShanghaiTech_B__IMG_178.npy",
+      "count": 61,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_178",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_18.jpg",
+      "points": "ShanghaiTech_B__IMG_18.npy",
+      "count": 178,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_18",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_180.jpg",
+      "points": "ShanghaiTech_B__IMG_180.npy",
+      "count": 65,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_180",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_181.jpg",
+      "points": "ShanghaiTech_B__IMG_181.npy",
+      "count": 108,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_181",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_182.jpg",
+      "points": "ShanghaiTech_B__IMG_182.npy",
+      "count": 105,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_182",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_183.jpg",
+      "points": "ShanghaiTech_B__IMG_183.npy",
+      "count": 116,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_183",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_184.jpg",
+      "points": "ShanghaiTech_B__IMG_184.npy",
+      "count": 81,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_184",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_185.jpg",
+      "points": "ShanghaiTech_B__IMG_185.npy",
+      "count": 136,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_185",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_187.jpg",
+      "points": "ShanghaiTech_B__IMG_187.npy",
+      "count": 125,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_187",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_189.jpg",
+      "points": "ShanghaiTech_B__IMG_189.npy",
+      "count": 90,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_189",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_19.jpg",
+      "points": "ShanghaiTech_B__IMG_19.npy",
+      "count": 43,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_19",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_190.jpg",
+      "points": "ShanghaiTech_B__IMG_190.npy",
+      "count": 147,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_190",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_192.jpg",
+      "points": "ShanghaiTech_B__IMG_192.npy",
+      "count": 64,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_192",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_195.jpg",
+      "points": "ShanghaiTech_B__IMG_195.npy",
+      "count": 29,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_195",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_196.jpg",
+      "points": "ShanghaiTech_B__IMG_196.npy",
+      "count": 33,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_196",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_198.jpg",
+      "points": "ShanghaiTech_B__IMG_198.npy",
+      "count": 120,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_198",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_199.jpg",
+      "points": "ShanghaiTech_B__IMG_199.npy",
+      "count": 120,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_199",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_2.jpg",
+      "points": "ShanghaiTech_B__IMG_2.npy",
+      "count": 152,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_2",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_20.jpg",
+      "points": "ShanghaiTech_B__IMG_20.npy",
+      "count": 90,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_20",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_202.jpg",
+      "points": "ShanghaiTech_B__IMG_202.npy",
+      "count": 167,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_202",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_204.jpg",
+      "points": "ShanghaiTech_B__IMG_204.npy",
+      "count": 95,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_204",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_206.jpg",
+      "points": "ShanghaiTech_B__IMG_206.npy",
+      "count": 46,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_206",
+      "split": "train"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_207.jpg",
+      "points": "ShanghaiTech_B__IMG_207.npy",
+      "count": 188,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_207",
+      "split": "train"
+    },
+    {
+      "image": "Beijing_BRT__1-20160620091226.jpg",
+      "points": "Beijing_BRT__1-20160620091226.npy",
+      "count": 8,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "val"
+    },
+    {
+      "image": "Beijing_BRT__1-20160620091411.jpg",
+      "points": "Beijing_BRT__1-20160620091411.npy",
+      "count": 14,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "val"
+    },
+    {
+      "image": "Beijing_BRT__1-20160620091418.jpg",
+      "points": "Beijing_BRT__1-20160620091418.npy",
+      "count": 11,
+      "source": "Beijing_BRT",
+      "scene": "camera_1",
+      "split": "val"
+    },
+    {
+      "image": "Beijing_BRT__2-20170318182549.jpg",
+      "points": "Beijing_BRT__2-20170318182549.npy",
+      "count": 5,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "val"
+    },
+    {
+      "image": "Beijing_BRT__2-20170322111411.jpg",
+      "points": "Beijing_BRT__2-20170322111411.npy",
+      "count": 26,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "val"
+    },
+    {
+      "image": "Beijing_BRT__2-20170322111413.jpg",
+      "points": "Beijing_BRT__2-20170322111413.npy",
+      "count": 29,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "val"
+    },
+    {
+      "image": "Beijing_BRT__2-20170322111416.jpg",
+      "points": "Beijing_BRT__2-20170322111416.npy",
+      "count": 24,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "val"
+    },
+    {
+      "image": "Beijing_BRT__2-20170322111421.jpg",
+      "points": "Beijing_BRT__2-20170322111421.npy",
+      "count": 17,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "val"
+    },
+    {
+      "image": "Beijing_BRT__2-20170322111423.jpg",
+      "points": "Beijing_BRT__2-20170322111423.npy",
+      "count": 14,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "val"
+    },
+    {
+      "image": "Beijing_BRT__2-20170505100648.jpg",
+      "points": "Beijing_BRT__2-20170505100648.npy",
+      "count": 4,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "val"
+    },
+    {
+      "image": "Beijing_BRT__2-20170505100719.jpg",
+      "points": "Beijing_BRT__2-20170505100719.npy",
+      "count": 9,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "val"
+    },
+    {
+      "image": "Beijing_BRT__2-20170505100725.jpg",
+      "points": "Beijing_BRT__2-20170505100725.npy",
+      "count": 10,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "val"
+    },
+    {
+      "image": "Beijing_BRT__2-20170505100749.jpg",
+      "points": "Beijing_BRT__2-20170505100749.npy",
+      "count": 9,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "val"
+    },
+    {
+      "image": "Beijing_BRT__2-20170505100811.jpg",
+      "points": "Beijing_BRT__2-20170505100811.npy",
+      "count": 9,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "val"
+    },
+    {
+      "image": "Beijing_BRT__2-20170505100902.jpg",
+      "points": "Beijing_BRT__2-20170505100902.npy",
+      "count": 9,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "val"
+    },
+    {
+      "image": "Beijing_BRT__2-20170505101344.jpg",
+      "points": "Beijing_BRT__2-20170505101344.npy",
+      "count": 10,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "val"
+    },
+    {
+      "image": "Beijing_BRT__2-20170505101402.jpg",
+      "points": "Beijing_BRT__2-20170505101402.npy",
+      "count": 13,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "val"
+    },
+    {
+      "image": "Beijing_BRT__2-20170505101410.jpg",
+      "points": "Beijing_BRT__2-20170505101410.npy",
+      "count": 11,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "val"
+    },
+    {
+      "image": "Beijing_BRT__2-20170505101423.jpg",
+      "points": "Beijing_BRT__2-20170505101423.npy",
+      "count": 4,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "val"
+    },
+    {
+      "image": "Beijing_BRT__2-20170505101432.jpg",
+      "points": "Beijing_BRT__2-20170505101432.npy",
+      "count": 3,
+      "source": "Beijing_BRT",
+      "scene": "camera_2",
+      "split": "val"
+    },
+    {
+      "image": "FDST__16__002.jpg",
+      "points": "FDST__16__002.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "16",
+      "split": "val"
+    },
+    {
+      "image": "FDST__16__007.jpg",
+      "points": "FDST__16__007.npy",
+      "count": 19,
+      "source": "FDST",
+      "scene": "16",
+      "split": "val"
+    },
+    {
+      "image": "FDST__16__012.jpg",
+      "points": "FDST__16__012.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "16",
+      "split": "val"
+    },
+    {
+      "image": "FDST__16__020.jpg",
+      "points": "FDST__16__020.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "16",
+      "split": "val"
+    },
+    {
+      "image": "FDST__17__039.jpg",
+      "points": "FDST__17__039.npy",
+      "count": 34,
+      "source": "FDST",
+      "scene": "17",
+      "split": "val"
+    },
+    {
+      "image": "FDST__17__098.jpg",
+      "points": "FDST__17__098.npy",
+      "count": 36,
+      "source": "FDST",
+      "scene": "17",
+      "split": "val"
+    },
+    {
+      "image": "FDST__17__122.jpg",
+      "points": "FDST__17__122.npy",
+      "count": 35,
+      "source": "FDST",
+      "scene": "17",
+      "split": "val"
+    },
+    {
+      "image": "FDST__22__008.jpg",
+      "points": "FDST__22__008.npy",
+      "count": 26,
+      "source": "FDST",
+      "scene": "22",
+      "split": "val"
+    },
+    {
+      "image": "FDST__22__065.jpg",
+      "points": "FDST__22__065.npy",
+      "count": 24,
+      "source": "FDST",
+      "scene": "22",
+      "split": "val"
+    },
+    {
+      "image": "FDST__22__149.jpg",
+      "points": "FDST__22__149.npy",
+      "count": 30,
+      "source": "FDST",
+      "scene": "22",
+      "split": "val"
+    },
+    {
+      "image": "FDST__33__004.jpg",
+      "points": "FDST__33__004.npy",
+      "count": 17,
+      "source": "FDST",
+      "scene": "33",
+      "split": "val"
+    },
+    {
+      "image": "FDST__33__016.jpg",
+      "points": "FDST__33__016.npy",
+      "count": 17,
+      "source": "FDST",
+      "scene": "33",
+      "split": "val"
+    },
+    {
+      "image": "FDST__33__031.jpg",
+      "points": "FDST__33__031.npy",
+      "count": 18,
+      "source": "FDST",
+      "scene": "33",
+      "split": "val"
+    },
+    {
+      "image": "FDST__33__088.jpg",
+      "points": "FDST__33__088.npy",
+      "count": 17,
+      "source": "FDST",
+      "scene": "33",
+      "split": "val"
+    },
+    {
+      "image": "FDST__33__106.jpg",
+      "points": "FDST__33__106.npy",
+      "count": 17,
+      "source": "FDST",
+      "scene": "33",
+      "split": "val"
+    },
+    {
+      "image": "FDST__37__008.jpg",
+      "points": "FDST__37__008.npy",
+      "count": 13,
+      "source": "FDST",
+      "scene": "37",
+      "split": "val"
+    },
+    {
+      "image": "FDST__37__027.jpg",
+      "points": "FDST__37__027.npy",
+      "count": 14,
+      "source": "FDST",
+      "scene": "37",
+      "split": "val"
+    },
+    {
+      "image": "FDST__37__055.jpg",
+      "points": "FDST__37__055.npy",
+      "count": 13,
+      "source": "FDST",
+      "scene": "37",
+      "split": "val"
+    },
+    {
+      "image": "FDST__37__119.jpg",
+      "points": "FDST__37__119.npy",
+      "count": 12,
+      "source": "FDST",
+      "scene": "37",
+      "split": "val"
+    },
+    {
+      "image": "FDST__47__015.jpg",
+      "points": "FDST__47__015.npy",
+      "count": 11,
+      "source": "FDST",
+      "scene": "47",
+      "split": "val"
+    },
+    {
+      "image": "FDST__47__064.jpg",
+      "points": "FDST__47__064.npy",
+      "count": 13,
+      "source": "FDST",
+      "scene": "47",
+      "split": "val"
+    },
+    {
+      "image": "FDST__47__102.jpg",
+      "points": "FDST__47__102.npy",
+      "count": 13,
+      "source": "FDST",
+      "scene": "47",
+      "split": "val"
+    },
+    {
+      "image": "FDST__47__107.jpg",
+      "points": "FDST__47__107.npy",
+      "count": 13,
+      "source": "FDST",
+      "scene": "47",
+      "split": "val"
+    },
+    {
+      "image": "FDST__51__051.jpg",
+      "points": "FDST__51__051.npy",
+      "count": 44,
+      "source": "FDST",
+      "scene": "51",
+      "split": "val"
+    },
+    {
+      "image": "FDST__51__059.jpg",
+      "points": "FDST__51__059.npy",
+      "count": 44,
+      "source": "FDST",
+      "scene": "51",
+      "split": "val"
+    },
+    {
+      "image": "FDST__51__077.jpg",
+      "points": "FDST__51__077.npy",
+      "count": 43,
+      "source": "FDST",
+      "scene": "51",
+      "split": "val"
+    },
+    {
+      "image": "FDST__52__010.jpg",
+      "points": "FDST__52__010.npy",
+      "count": 38,
+      "source": "FDST",
+      "scene": "52",
+      "split": "val"
+    },
+    {
+      "image": "FDST__52__034.jpg",
+      "points": "FDST__52__034.npy",
+      "count": 38,
+      "source": "FDST",
+      "scene": "52",
+      "split": "val"
+    },
+    {
+      "image": "FDST__52__056.jpg",
+      "points": "FDST__52__056.npy",
+      "count": 39,
+      "source": "FDST",
+      "scene": "52",
+      "split": "val"
+    },
+    {
+      "image": "FDST__72__011.jpg",
+      "points": "FDST__72__011.npy",
+      "count": 39,
+      "source": "FDST",
+      "scene": "72",
+      "split": "val"
+    },
+    {
+      "image": "FDST__72__106.jpg",
+      "points": "FDST__72__106.npy",
+      "count": 35,
+      "source": "FDST",
+      "scene": "72",
+      "split": "val"
+    },
+    {
+      "image": "FDST__72__147.jpg",
+      "points": "FDST__72__147.npy",
+      "count": 32,
+      "source": "FDST",
+      "scene": "72",
+      "split": "val"
+    },
+    {
+      "image": "FDST__78__133.jpg",
+      "points": "FDST__78__133.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "78",
+      "split": "val"
+    },
+    {
+      "image": "FDST__78__142.jpg",
+      "points": "FDST__78__142.npy",
+      "count": 19,
+      "source": "FDST",
+      "scene": "78",
+      "split": "val"
+    },
+    {
+      "image": "FDST__78__148.jpg",
+      "points": "FDST__78__148.npy",
+      "count": 19,
+      "source": "FDST",
+      "scene": "78",
+      "split": "val"
+    },
+    {
+      "image": "FDST__81__086.jpg",
+      "points": "FDST__81__086.npy",
+      "count": 19,
+      "source": "FDST",
+      "scene": "81",
+      "split": "val"
+    },
+    {
+      "image": "FDST__81__092.jpg",
+      "points": "FDST__81__092.npy",
+      "count": 19,
+      "source": "FDST",
+      "scene": "81",
+      "split": "val"
+    },
+    {
+      "image": "FDST__81__116.jpg",
+      "points": "FDST__81__116.npy",
+      "count": 19,
+      "source": "FDST",
+      "scene": "81",
+      "split": "val"
+    },
+    {
+      "image": "FDST__81__148.jpg",
+      "points": "FDST__81__148.npy",
+      "count": 18,
+      "source": "FDST",
+      "scene": "81",
+      "split": "val"
+    },
+    {
+      "image": "FDST__82__001.jpg",
+      "points": "FDST__82__001.npy",
+      "count": 20,
+      "source": "FDST",
+      "scene": "82",
+      "split": "val"
+    },
+    {
+      "image": "FDST__82__017.jpg",
+      "points": "FDST__82__017.npy",
+      "count": 21,
+      "source": "FDST",
+      "scene": "82",
+      "split": "val"
+    },
+    {
+      "image": "FDST__82__041.jpg",
+      "points": "FDST__82__041.npy",
+      "count": 23,
+      "source": "FDST",
+      "scene": "82",
+      "split": "val"
+    },
+    {
+      "image": "FDST__93__012.jpg",
+      "points": "FDST__93__012.npy",
+      "count": 36,
+      "source": "FDST",
+      "scene": "93",
+      "split": "val"
+    },
+    {
+      "image": "FDST__93__029.jpg",
+      "points": "FDST__93__029.npy",
+      "count": 35,
+      "source": "FDST",
+      "scene": "93",
+      "split": "val"
+    },
+    {
+      "image": "FDST__93__139.jpg",
+      "points": "FDST__93__139.npy",
+      "count": 35,
+      "source": "FDST",
+      "scene": "93",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000025.jpg",
+      "points": "Mall__seq_000025.npy",
+      "count": 37,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000030.jpg",
+      "points": "Mall__seq_000030.npy",
+      "count": 33,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000054.jpg",
+      "points": "Mall__seq_000054.npy",
+      "count": 17,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000117.jpg",
+      "points": "Mall__seq_000117.npy",
+      "count": 26,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000137.jpg",
+      "points": "Mall__seq_000137.npy",
+      "count": 27,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000182.jpg",
+      "points": "Mall__seq_000182.npy",
+      "count": 17,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000255.jpg",
+      "points": "Mall__seq_000255.npy",
+      "count": 17,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000267.jpg",
+      "points": "Mall__seq_000267.npy",
+      "count": 30,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000320.jpg",
+      "points": "Mall__seq_000320.npy",
+      "count": 13,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000366.jpg",
+      "points": "Mall__seq_000366.npy",
+      "count": 29,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000384.jpg",
+      "points": "Mall__seq_000384.npy",
+      "count": 40,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000393.jpg",
+      "points": "Mall__seq_000393.npy",
+      "count": 43,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000410.jpg",
+      "points": "Mall__seq_000410.npy",
+      "count": 38,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000562.jpg",
+      "points": "Mall__seq_000562.npy",
+      "count": 20,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000591.jpg",
+      "points": "Mall__seq_000591.npy",
+      "count": 29,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000635.jpg",
+      "points": "Mall__seq_000635.npy",
+      "count": 33,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000678.jpg",
+      "points": "Mall__seq_000678.npy",
+      "count": 33,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000697.jpg",
+      "points": "Mall__seq_000697.npy",
+      "count": 31,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000717.jpg",
+      "points": "Mall__seq_000717.npy",
+      "count": 43,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000760.jpg",
+      "points": "Mall__seq_000760.npy",
+      "count": 41,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000895.jpg",
+      "points": "Mall__seq_000895.npy",
+      "count": 36,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000926.jpg",
+      "points": "Mall__seq_000926.npy",
+      "count": 24,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000942.jpg",
+      "points": "Mall__seq_000942.npy",
+      "count": 32,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_000982.jpg",
+      "points": "Mall__seq_000982.npy",
+      "count": 28,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_001015.jpg",
+      "points": "Mall__seq_001015.npy",
+      "count": 28,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_001039.jpg",
+      "points": "Mall__seq_001039.npy",
+      "count": 32,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_001133.jpg",
+      "points": "Mall__seq_001133.npy",
+      "count": 23,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_001190.jpg",
+      "points": "Mall__seq_001190.npy",
+      "count": 28,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_001221.jpg",
+      "points": "Mall__seq_001221.npy",
+      "count": 32,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_001279.jpg",
+      "points": "Mall__seq_001279.npy",
+      "count": 35,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_001302.jpg",
+      "points": "Mall__seq_001302.npy",
+      "count": 30,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_001335.jpg",
+      "points": "Mall__seq_001335.npy",
+      "count": 18,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_001424.jpg",
+      "points": "Mall__seq_001424.npy",
+      "count": 38,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_001547.jpg",
+      "points": "Mall__seq_001547.npy",
+      "count": 39,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_001578.jpg",
+      "points": "Mall__seq_001578.npy",
+      "count": 29,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_001620.jpg",
+      "points": "Mall__seq_001620.npy",
+      "count": 30,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_001838.jpg",
+      "points": "Mall__seq_001838.npy",
+      "count": 36,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_001878.jpg",
+      "points": "Mall__seq_001878.npy",
+      "count": 26,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_001913.jpg",
+      "points": "Mall__seq_001913.npy",
+      "count": 35,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "Mall__seq_001925.jpg",
+      "points": "Mall__seq_001925.npy",
+      "count": 25,
+      "source": "Mall",
+      "scene": "mall_camera",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_101.jpg",
+      "points": "ShanghaiTech_B__IMG_101.npy",
+      "count": 83,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_101",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_103.jpg",
+      "points": "ShanghaiTech_B__IMG_103.npy",
+      "count": 151,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_103",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_120.jpg",
+      "points": "ShanghaiTech_B__IMG_120.npy",
+      "count": 28,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_120",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_135.jpg",
+      "points": "ShanghaiTech_B__IMG_135.npy",
+      "count": 42,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_135",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_14.jpg",
+      "points": "ShanghaiTech_B__IMG_14.npy",
+      "count": 50,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_14",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_140.jpg",
+      "points": "ShanghaiTech_B__IMG_140.npy",
+      "count": 165,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_140",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_142.jpg",
+      "points": "ShanghaiTech_B__IMG_142.npy",
+      "count": 146,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_142",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_143.jpg",
+      "points": "ShanghaiTech_B__IMG_143.npy",
+      "count": 30,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_143",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_146.jpg",
+      "points": "ShanghaiTech_B__IMG_146.npy",
+      "count": 96,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_146",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_151.jpg",
+      "points": "ShanghaiTech_B__IMG_151.npy",
+      "count": 161,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_151",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_153.jpg",
+      "points": "ShanghaiTech_B__IMG_153.npy",
+      "count": 27,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_153",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_156.jpg",
+      "points": "ShanghaiTech_B__IMG_156.npy",
+      "count": 87,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_156",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_166.jpg",
+      "points": "ShanghaiTech_B__IMG_166.npy",
+      "count": 103,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_166",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_169.jpg",
+      "points": "ShanghaiTech_B__IMG_169.npy",
+      "count": 109,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_169",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_17.jpg",
+      "points": "ShanghaiTech_B__IMG_17.npy",
+      "count": 49,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_17",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_179.jpg",
+      "points": "ShanghaiTech_B__IMG_179.npy",
+      "count": 45,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_179",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_201.jpg",
+      "points": "ShanghaiTech_B__IMG_201.npy",
+      "count": 30,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_201",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_205.jpg",
+      "points": "ShanghaiTech_B__IMG_205.npy",
+      "count": 103,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_205",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_219.jpg",
+      "points": "ShanghaiTech_B__IMG_219.npy",
+      "count": 50,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_219",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_225.jpg",
+      "points": "ShanghaiTech_B__IMG_225.npy",
+      "count": 80,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_225",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_236.jpg",
+      "points": "ShanghaiTech_B__IMG_236.npy",
+      "count": 37,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_236",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_249.jpg",
+      "points": "ShanghaiTech_B__IMG_249.npy",
+      "count": 60,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_249",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_251.jpg",
+      "points": "ShanghaiTech_B__IMG_251.npy",
+      "count": 68,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_251",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_262.jpg",
+      "points": "ShanghaiTech_B__IMG_262.npy",
+      "count": 47,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_262",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_264.jpg",
+      "points": "ShanghaiTech_B__IMG_264.npy",
+      "count": 29,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_264",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_272.jpg",
+      "points": "ShanghaiTech_B__IMG_272.npy",
+      "count": 198,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_272",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_276.jpg",
+      "points": "ShanghaiTech_B__IMG_276.npy",
+      "count": 26,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_276",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_277.jpg",
+      "points": "ShanghaiTech_B__IMG_277.npy",
+      "count": 26,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_277",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_286.jpg",
+      "points": "ShanghaiTech_B__IMG_286.npy",
+      "count": 130,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_286",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_287.jpg",
+      "points": "ShanghaiTech_B__IMG_287.npy",
+      "count": 121,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_287",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_289.jpg",
+      "points": "ShanghaiTech_B__IMG_289.npy",
+      "count": 123,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_289",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_290.jpg",
+      "points": "ShanghaiTech_B__IMG_290.npy",
+      "count": 78,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_290",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_299.jpg",
+      "points": "ShanghaiTech_B__IMG_299.npy",
+      "count": 59,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_299",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_3.jpg",
+      "points": "ShanghaiTech_B__IMG_3.npy",
+      "count": 29,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_3",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_304.jpg",
+      "points": "ShanghaiTech_B__IMG_304.npy",
+      "count": 171,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_304",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_31.jpg",
+      "points": "ShanghaiTech_B__IMG_31.npy",
+      "count": 172,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_31",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_317.jpg",
+      "points": "ShanghaiTech_B__IMG_317.npy",
+      "count": 108,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_317",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_332.jpg",
+      "points": "ShanghaiTech_B__IMG_332.npy",
+      "count": 15,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_332",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_337.jpg",
+      "points": "ShanghaiTech_B__IMG_337.npy",
+      "count": 89,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_337",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_345.jpg",
+      "points": "ShanghaiTech_B__IMG_345.npy",
+      "count": 77,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_345",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_347.jpg",
+      "points": "ShanghaiTech_B__IMG_347.npy",
+      "count": 32,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_347",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_353.jpg",
+      "points": "ShanghaiTech_B__IMG_353.npy",
+      "count": 88,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_353",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_38.jpg",
+      "points": "ShanghaiTech_B__IMG_38.npy",
+      "count": 65,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_38",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_391.jpg",
+      "points": "ShanghaiTech_B__IMG_391.npy",
+      "count": 89,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_391",
+      "split": "val"
+    },
+    {
+      "image": "ShanghaiTech_B__IMG_61.jpg",
+      "points": "ShanghaiTech_B__IMG_61.npy",
+      "count": 28,
+      "source": "ShanghaiTech_B",
+      "scene": "IMG_61",
+      "split": "val"
+    }
+  ]
+}

@@ -100,7 +100,7 @@ only when its four candidate children *disagree* about how busy they are:
 
 ```
 score(node) = std(weighted edge density of the 4 children) / frame mean density
-split if score >= 0.35,  stopping at max_depth = 6 or a 12 px region
+split if score >= threshold, stopping at max_depth = 6 or a 12 px region
 ```
 
 Two design notes:
@@ -114,13 +114,18 @@ The result: empty sky and bare platform stay as a few large leaves, the dense
 band of people subdivides. `crowdq/quadtree.py` also provides the **fixed
 grid** used as the control condition.
 
+The published tuned model uses `split_threshold = 0.6`; its saved
+`models/fusion_tuned_config.json` records the exact inference settings.
+
 ### 4.3 Perspective correction — `crowdq/perspective.py`
 
 A person far from the camera occupies fewer pixels, so raw area is the wrong
-denominator. Two options: a **linear depth weight** (default) or a
+denominator. Two options: a **linear depth weight** or a
 **ground-plane homography** weight map when four reference points are
 available. Every area and density feature is expressed in
-perspective-corrected units.
+perspective-corrected units when the correction is enabled. The published
+tuned model disables this correction and the foreground proxy, following the
+cross-camera ablation results.
 
 ### 4.4 Per-region features and the fusion regressor — `crowdq/cues.py`, `crowdq/model.py`, `crowdq/forest.py`
 
@@ -170,8 +175,8 @@ count are exact ground truth.
 
 `data/real_index.json` is the **frozen manifest of the exact split** behind
 the published numbers (its test mean is 40.98, matching the results files).
-`scripts/fetch_dataset.py` re-downloads the images; the dataset itself is
-gitignored.
+The images and head-point annotations are included in `data/real`.
+`scripts/fetch_dataset.py` can re-download them for an independent reproduction.
 
 Qualitative testing adds **42 freely licensed Wikimedia Commons photographs**
 (platforms, buses, metro, airports, stadiums, markets, protests, beaches)
