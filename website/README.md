@@ -7,3 +7,11 @@ python -m http.server 8000
 ```
 
 Open <http://localhost:8000/website/>. The site is static and has no build step. Its charts, images, and explorer read the project outputs in `outputs/`, `report/figures/`, and `data/real/`; generate or keep those files alongside the site.
+
+The six-view comparisons for all 150 held-out images live in `outputs/showcase/all_images/`. To regenerate them from the saved models and per-image CSV, run:
+
+```powershell
+python scripts/build_website_comparisons.py
+```
+
+The separate [Steps page](steps.html) uses the saved 12-stage walkthrough in `outputs/walkthrough/ours_steps.jpg`.

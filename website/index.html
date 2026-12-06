@@ -7,12 +7,13 @@
   <meta name="description" content="Explore the results of a classical crowd density estimator against person detectors on 150 labeled images.">
   <title>CrowdQ — Counting beyond detection</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="comparison.css">
   <script src="app.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>CROWD<span class="accent">Q</span></span></a>
-    <nav aria-label="Main navigation"><a href="#results">Results</a><a href="#how">How it works</a><a href="#explore">Explore images</a><a href="#about">About</a></nav>
+    <nav aria-label="Main navigation"><a href="#results">Results</a><a href="steps.html">Steps</a><a href="#explore">Explore images</a><a href="#about">About</a></nav>
     <a class="header-link" href="https://github.com/afreenorbit/cgip" target="_blank" rel="noreferrer">View source <span aria-hidden="true">↗</span></a>
   </header>
 
@@ -22,7 +23,7 @@
         <div class="eyebrow"><span class="live-dot"></span> COMPUTER GRAPHICS & IMAGE PROCESSING · RESEARCH PROJECT</div>
         <h1>Count the crowd.<br><em>See the density.</em></h1>
         <p class="hero-lede">When a crowd gets dense, individual people become hard to detect. CrowdQ estimates the number of people across image regions, then turns those estimates into a density map.</p>
-        <div class="hero-actions"><a class="button primary" href="#results">Explore the results</a><a class="button ghost" href="#explore">Browse test images</a></div>
+        <div class="hero-actions"><a class="button primary" href="#results">Explore the results</a><a class="button ghost" href="steps.html">See the process</a></div>
         <p class="hero-note">Evaluated on 150 held-out images from four public crowd datasets.</p>
       </div>
       <figure class="hero-visual">
@@ -57,11 +58,13 @@
     <section id="how" class="section wrap">
       <div class="section-heading"><div><p class="kicker">03 / THE METHOD</p><h2>From pixels to people.</h2></div><p>A classical, GPU-free pipeline extracts visual cues, partitions the frame, estimates people in each region, and combines the estimates.</p></div>
       <div class="process-grid"><article><span>INPUT</span><h3>Read the scene</h3><p>Edges, gradients, texture, and other image cues reveal the structure of a crowd.</p></article><article><span>REGIONS</span><h3>Divide adaptively</h3><p>A quadtree splits areas where visual density changes, giving the model local evidence.</p></article><article><span>ESTIMATE</span><h3>Sum the counts</h3><p>A trained random forest predicts people per region. Those counts form the total and heatmap.</p></article></div>
-      <div class="walkthrough"><img src="../outputs/walkthrough/ours_steps.jpg" alt="Step by step visual walkthrough of the CrowdQ image processing pipeline." loading="lazy"><div><p class="kicker">THE VISUAL WALKTHROUGH</p><h3>Follow one frame through the pipeline.</h3><p>This example shows the input, visual cues, region splitting, and final density estimate.</p><a class="text-link" href="../METHODOLOGY.md">Read the full methodology <span aria-hidden="true">↗</span></a></div></div>
+      <div class="walkthrough"><img src="../outputs/walkthrough/ours_steps.jpg" alt="Step by step visual walkthrough of the CrowdQ image processing pipeline." loading="lazy"><div><p class="kicker">THE VISUAL WALKTHROUGH</p><h3>Follow one frame through the pipeline.</h3><p>Scroll through each preprocessing stage, see the quadtree form, and watch region estimates become a heatmap.</p><a class="text-link" href="steps.html">Explore the 12 steps <span aria-hidden="true">↗</span></a></div></div>
     </section>
 
     <section id="explore" class="section explore-section"><div class="wrap">
-      <div class="section-heading"><div><p class="kicker">04 / IMAGE EXPLORER</p><h2>Look at the predictions.</h2></div><p>Browse the held-out test images and compare model counts against annotated truth. Select an image to inspect it.</p></div>
+      <div class="section-heading"><div><p class="kicker">04 / IMAGE EXPLORER</p><h2>Same image. Six views.</h2></div><p>Compare annotated truth, two CrowdQ variants, YOLOv8n, HOG + SVM, and Haar faces. Select any test image to see every model’s visual output and count.</p></div>
+      <div class="featured-compare"><div class="featured-heading"><div><p class="kicker">FEATURED COMPARISON</p><h3>What each method actually draws</h3><p>Red dots mark annotated heads. CrowdQ draws region density; detectors draw boxes around people or faces they find.</p></div><span>Mall · 36 people</span></div><div class="featured-panels" id="featured-panels"></div></div>
+      <div class="explore-subhead"><h3>All 150 held-out images</h3><p>Choose an image for the full six-view comparison.</p></div>
       <div class="explore-controls"><label>Dataset<select id="source-filter"><option value="all">All datasets</option><option value="Mall">Mall</option><option value="FDST">FDST</option><option value="Beijing_BRT">Beijing-BRT</option><option value="ShanghaiTech_B">ShanghaiTech B</option></select></label><label>Sort by<select id="sort-filter"><option value="truth-desc">Most people</option><option value="truth-asc">Fewest people</option><option value="error-desc">Largest CrowdQ error</option><option value="error-asc">Smallest CrowdQ error</option></select></label><label class="search-label">Find image<input id="search-filter" type="search" placeholder="Filename or dataset"></label><span id="result-count" aria-live="polite"></span></div>
       <div id="image-grid" class="image-grid"></div>
       <button class="button more-button" id="load-more" type="button">Show more images</button>

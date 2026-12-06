@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a22">
+  <meta name="description" content="Follow one crowd image through 12 real preprocessing and estimation stages.">
+  <title>Steps — CrowdQ</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="steps.css">
+  <script src="steps.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>CROWD<span class="accent">Q</span></span></a>
+    <nav aria-label="Main navigation"><a href="index.html#results">Results</a><a href="steps.html" aria-current="page">Steps</a><a href="index.html#explore">Explore images</a><a href="index.html#about">About</a></nav>
+    <a class="header-link" href="https://github.com/afreenorbit/cgip" target="_blank" rel="noreferrer">View source <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <section class="steps-hero wrap">
+      <p class="kicker">THE CROWDQ PIPELINE / ONE REAL TEST IMAGE</p>
+      <h1>One image.<br><em>Twelve transformations.</em></h1>
+      <p>Follow <strong>Mall__seq_000895.jpg</strong> from its original pixels to a predicted crowd count and density map. Scroll to advance through the actual saved output of each stage.</p>
+      <div class="steps-truth"><span>ANNOTATED TRUTH <strong>36 people</strong></span><span>CROWDQ PREDICTION <strong>32.3 people</strong></span><span>WORKING WIDTH <strong>640 px</strong></span></div>
+      <a class="scroll-cue" href="#timeline">Scroll through the process ↓</a>
+    </section>
+
+    <section id="timeline" class="timeline-section">
+      <div class="timeline-shell wrap">
+        <div class="sticky-visual"><div class="visual-topline"><span>LIVE PIPELINE VIEW</span><span id="stage-counter">01 / 12</span></div><div id="stage-image" class="stage-image" role="img" aria-label="Original resized Mall crowd image"></div><div class="visual-footer"><div><span id="stage-phase">INPUT</span><strong id="stage-title">Start with a real crowd image</strong></div><div class="progress-track"><div id="progress-fill"></div></div></div><p class="visual-note">Images are the saved outputs of <code>scripts/make_walkthrough.py</code>.</p></div>
+        <div class="timeline-copy">
+          <article class="timeline-step active" data-stage="0"><span class="step-num">01 / INPUT</span><h2>Start with the image.</h2><p>The Mall test frame is resized to 640 pixels wide. Every image uses this width because the model’s learned features depend on image scale.</p><span class="step-tag">Colour image · 640 px</span></article>
+          <article class="timeline-step" data-stage="1"><span class="step-num">02 / PREPROCESS</span><h2>Turn colour into brightness.</h2><p>Greyscale reduces the image to one brightness value per pixel. A 5×5 Gaussian blur softens camera noise and JPEG speckles before edge and corner detection.</p><span class="step-tag">Greyscale + Gaussian blur</span></article>
+          <article class="timeline-step" data-stage="2"><span class="step-num">03 / STRUCTURE</span><h2>Find the sharp outlines.</h2><p>Canny edge detection marks thin boundaries around visible structures. The tuned pipeline uses thresholds of 60 and 150.</p><span class="step-tag">Canny edge map</span></article>
+          <article class="timeline-step" data-stage="3"><span class="step-num">04 / SCALE</span><h2>Look at larger patterns too.</h2><p>The image is halved, Canny runs again, and the result is enlarged. Tiny details fade while larger bodies and scene structures remain.</p><span class="step-tag">Coarse edges</span></article>
+          <article class="timeline-step" data-stage="4"><span class="step-num">05 / GRADIENT</span><h2>Measure how fast pixels change.</h2><p>Sobel gradients measure the strength of brightness changes. Brighter areas in this map contain stronger transitions.</p><span class="step-tag">Sobel strength</span></article>
+          <article class="timeline-step" data-stage="5"><span class="step-num">06 / TEXTURE</span><h2>Reveal the fine detail.</h2><p>The Laplacian responds to rapid changes in the gradient. It helps separate busy texture from smooth floor or sky.</p><span class="step-tag">Laplacian detail</span></article>
+          <article class="timeline-step" data-stage="6"><span class="step-num">07 / CORNERS</span><h2>Mark the visual junctions.</h2><p>FAST finds corners around heads, shoulders, bags, and clutter. Corner density is a strong cue, but it is not a direct person count.</p><span class="step-tag">FAST corners</span></article>
+          <article class="timeline-step" data-stage="7"><span class="step-num">08 / COLOUR</span><h2>Check what the texture belongs to.</h2><p>HSV saturation and excess green help the model recognize colour context. Green plants can have many edges without being people.</p><span class="step-tag">Colour cues</span></article>
+          <article class="timeline-step optional" data-stage="8"><span class="step-num">09 / OPTIONAL CUE</span><h2>Estimate foreground.</h2><p>The all-cues model compares the frame with an estimated background and cleans the mask with morphology. This cue is <strong>off in the shipped tuned model</strong> because it hurt accuracy across mixed cameras.</p><span class="step-tag">Shown for explanation · tuned model off</span></article>
+          <article class="timeline-step" data-stage="9"><span class="step-num">10 / REGIONS</span><h2>Divide where the image changes.</h2><p>An adaptive quadtree splits uneven areas into smaller boxes. A split indicates variation in image evidence; it does not guarantee that people are there.</p><span class="step-tag">Adaptive quadtree</span></article>
+          <article class="timeline-step" data-stage="10"><span class="step-num">11 / ESTIMATE</span><h2>Predict people in each box.</h2><p>Each region becomes a vector of 33 measurements. The tuned model masks unused cues, and a trained random forest estimates how many people are in each region.</p><span class="step-tag">Region features → forest</span></article>
+          <article class="timeline-step" data-stage="11"><span class="step-num">12 / OUTPUT</span><h2>Add them up. Colour the density.</h2><p>Region estimates sum to <strong>32.3 people</strong> against 36 annotated heads. Density per region becomes the heatmap and LOW / MEDIUM / HIGH zones.</p><span class="step-tag">Total count + heatmap</span></article>
+        </div>
+      </div>
+    </section>
+    <section class="steps-end wrap"><p class="kicker">WHAT HAPPENS NEXT?</p><h2>Compare that output with detectors.</h2><p>CrowdQ predicts a count across regions; YOLOv8n, HOG + SVM, and Haar count their detected boxes. See what each method draws on the same held-out images.</p><div><a class="button primary" href="index.html#explore">Explore all 150 images</a><a class="button ghost" href="../METHODOLOGY.md">Read methodology</a></div></section>
+  </main>
+  <footer><div class="wrap"><span class="brand">CROWD<span class="accent">Q</span></span><span>Classical crowd density estimation · CGIP mini project</span><a href="index.html#top">Back to home ↑</a></div></footer>
+</body>
+</html>

@@ -12,6 +12,18 @@ function parseCSV(text) {
   return lines.map(line => Object.fromEntries(line.split(',').map((value, i) => [headers[i], value])));
 }
 function imagePath(row) { return root + row.image; }
+function panelPath(row) { return root + 'outputs/showcase/all_images/' + row.image.split('/').pop().replace(/\.jpg$/i,'.jpg'); }
+function comparisonViews(row) {
+  const models = [
+    ['Annotated truth', row.true, 'Head dots'],
+    ['CrowdQ · tuned', fmt(row.ours_tuned), 'Density regions'],
+    ['CrowdQ · all cues', fmt(row.ours_all_cues), 'Density regions'],
+    ['YOLOv8n', row.yolo, 'Person boxes'],
+    ['HOG + SVM', row.hog, 'Pedestrian boxes'],
+    ['Haar faces', row.haar, 'Face boxes'],
+  ];
+  return models.map(([name,count,kind],i) => `<article class="comparison-view"><div class="model-frame"><img src="${safe(panelPath(row))}" alt="${safe(name)} output on ${safe(row.image.split('/').pop())}" style="transform:translateX(-${i*100/6}%)" loading="lazy"></div><div class="model-meta"><div><span>${safe(kind)}</span><h4>${safe(name)}</h4></div><strong>${safe(count)}</strong></div></article>`).join('');
+}
 function renderMethods(data) {
   $('#method-table tbody').innerHTML = [...data.methods].sort((a,b) => a.MAE-b.MAE).map(m => `<tr><td>${safe(methodNames[m.method] || m.method)}</td><td>${fmt(m.MAE,2)}</td><td>${fmt(m.RMSE,2)}</td><td>${m.bias > 0 ? '+' : ''}${fmt(m.bias)}</td><td>${fmt(m.corr,2)}</td><td>${fmt(m.FPS)}</td></tr>`).join('');
   const max = Math.max(...data.by_crowd_size.flatMap(b => [b.ours_MAE,b.yolo_MAE]));
@@ -31,13 +43,13 @@ function renderImages() {
   document.querySelectorAll('.image-card').forEach(card => card.addEventListener('click',()=>openImage(list[Number(card.dataset.index)])));
 }
 function openImage(r) {
-  $('#dialog-content').innerHTML = `<img class="dialog-image" src="${safe(imagePath(r))}" alt="Selected crowd scene"><div class="dialog-body"><p class="kicker">${safe(displaySource[r.source] || r.source)} · HELD-OUT TEST IMAGE</p><h2>${safe(r.image.split('/').pop())}</h2><div class="dialog-stats"><div><span>Ground truth</span><strong>${safe(r.true)}</strong></div><div><span>CrowdQ</span><strong>${fmt(r.ours_tuned)}</strong></div><div><span>YOLOv8n</span><strong>${safe(r.yolo)}</strong></div><div><span>HOG + SVM</span><strong>${safe(r.hog)}</strong></div><div><span>Haar</span><strong>${safe(r.haar)}</strong></div></div><p>Ground truth is the number of annotated head points. Predictions are from the saved per-image evaluation.</p></div>`;
+  $('#dialog-content').innerHTML = `<div class="dialog-body"><p class="kicker">${safe(displaySource[r.source] || r.source)} · HELD-OUT TEST IMAGE</p><h2>${safe(r.image.split('/').pop())}</h2><p class="dialog-intro">One image, six rendered views. Count error against ${safe(r.true)} annotated people: CrowdQ ${Number(r.ours_error)>0?'+':''}${fmt(r.ours_error)}, YOLO ${Number(r.yolo_error)>0?'+':''}${safe(r.yolo_error)}.</p><div class="comparison-grid">${comparisonViews(r)}</div><p>Red dots show the head annotations used as ground truth. Both CrowdQ variants estimate people across regions; YOLO, HOG, and Haar draw detections. Counts come from the saved evaluation CSV.</p></div>`;
   $('#image-dialog').showModal();
 }
 async function init() {
   try { const response = await fetch(root+'outputs/comparison/comparison.json'); if (!response.ok) throw new Error(response.status); renderMethods(await response.json()); }
   catch(e) { $('#method-table tbody').innerHTML = '<tr><td colspan="6">Could not load comparison results. Serve the repository root with a local HTTP server.</td></tr>'; $('#bucket-chart').textContent = 'Could not load crowd-size results.'; }
-  try { const response = await fetch(root+'outputs/showcase/per_image.csv'); if (!response.ok) throw new Error(response.status); rows = parseCSV(await response.text()); renderImages(); }
+  try { const response = await fetch(root+'outputs/showcase/per_image.csv'); if (!response.ok) throw new Error(response.status); rows = parseCSV(await response.text()); renderImages(); const featured = rows.find(r=>r.image.endsWith('Mall__seq_000895.jpg')); if (featured) $('#featured-panels').innerHTML = comparisonViews(featured); }
   catch(e) { $('#image-grid').innerHTML = '<p class="empty-state">Could not load image results. Serve the repository root with a local HTTP server.</p>'; $('#load-more').hidden = true; }
 }
 ['source-filter','sort-filter','search-filter'].forEach(id => $('#'+id).addEventListener(id === 'search-filter' ? 'input' : 'change',()=>{shown=12;renderImages();}));
