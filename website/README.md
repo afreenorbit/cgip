@@ -1,5 +1,7 @@
 # CrowdQ results website
 
+The **Present** navigation item opens `presentation.html`, a ten-slide scrollable talk covering the three research families, our Family C implementation, preprocessing, adaptive quadtree, training, comparisons, and limitations. Scroll or use the arrow keys; press `N` for speaker cues and `F` for fullscreen.
+
 Run from the repository root so the site can load the existing images and result files:
 
 ```powershell
