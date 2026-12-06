@@ -50,6 +50,185 @@ people up the ranking flips and never comes back — at 100+ people YOLO is
 wrong by 83%, ours by 20%. The recommendation is *match the method to the
 scene*, not "use ours". Full breakdown in [RESULTS.md](RESULTS.md).
 
+## Every model, side by side, on labelled test images
+
+All five models below were run on the **same 150 held-out images**, which none
+of them was trained on. The images come from four public datasets:
+
+| Dataset | Test images |
+|---|---:|
+| FDST | 45 |
+| ShanghaiTech B | 45 |
+| Mall | 40 |
+| Beijing-BRT | 20 |
+
+Every image has a dot on every head, so the true count is known. Each image
+was resized to 640 px wide and every model ran on the same CPU. The images are
+in `data/real/images/`; the train/test split is the `split` field of
+`data/real/index.json` ("val" = test).
+
+| Model | What it is | Where in the code | MAE ↓ | MSE | RMSE | NAE | Bias | Mean predicted | Corr |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|
+| **Ours, density (tuned)** | Classical cues + adaptive quadtree + random forest | `crowdq/` | **9.39** | 238.0 | 15.43 | 0.229 | +2.7 | 43.7 | **0.92** |
+| Ours, density (all cues) | Same pipeline with every cue on | `crowdq/` | 12.27 | 380.0 | 19.49 | 0.299 | +4.9 | 45.8 | 0.87 |
+| YOLOv8n | Pre-trained deep person detector (ONNX, run with `cv2.dnn`) | `crowdq/detector_baseline.py` | 23.81 | 1860.0 | 43.13 | 0.581 | −23.5 | 17.5 | 0.31 |
+| HOG + SVM | OpenCV's built-in pedestrian detector | `crowdq/detector_baseline.py` | 37.27 | 2800.9 | 52.92 | 0.909 | −37.3 | 3.7 | 0.09 |
+| Haar cascade | OpenCV's frontal-face detector (Lab 10) | `crowdq/detector_baseline.py` | 40.13 | 3008.7 | 54.85 | 0.979 | −40.1 | 0.9 | 0.26 |
+
+The true count averages **41.0**. For each image, *error = predicted − true*:
+
+| Measure | Definition |
+|---|---|
+| MAE | Mean of \|error\| |
+| MSE | Mean of error² |
+| RMSE | √MSE |
+| NAE | MAE ÷ mean true count |
+| Bias | Mean of error: + over-counts, − under-counts |
+| Corr | Pearson correlation between predicted and true counts |
+
+Every number in the table is recomputed from
+[`outputs/showcase/per_image.csv`](outputs/showcase/per_image.csv). That file
+has one row per image: path, dataset, true count, every model's count, and
+our error and YOLO's error.
+
+### Step by step: from one image to a count
+
+One test image (`Mall__seq_000895.jpg`, 36 people) going through our method:
+
+![Our pipeline, step by step](outputs/walkthrough/ours_steps.jpg)
+
+| Step | What happens | Tool |
+|---|---|---|
+| 1 | Resize to 640 px wide | `cv2.resize` |
+| 2 | Greyscale, then 5×5 Gaussian blur to remove noise | `cvtColor`, `GaussianBlur` |
+| 3–8 | Compute the cue maps once for the whole frame: <br>• Canny edges at full and half size<br>• Sobel gradient strength<br>• Laplacian detail<br>• FAST corners<br>• colour (HSV saturation, excess green) | OpenCV |
+| 9 | Foreground mask (median background → absdiff → Otsu → open/close). The all-cues model only; the tuned model turns it off | OpenCV |
+| — | Turn every map into an integral image (18 of them), so any rectangle's sum takes 4 look-ups | `cv2.integral` |
+| 10 | Adaptive quadtree: split a box into 4 when its quarters disagree about edge density | our code, `crowdq/quadtree.py` |
+| 11 | 33 numbers per region → random forest → predicted people in that region | our code + scikit-learn |
+| 12 | Add the regions = total. Colour each region by density = heatmap and LOW / MEDIUM / HIGH | our code, `crowdq/visualize.py` |
+
+The three detectors on the same image. Each finds objects and counts its boxes:
+
+![How the detectors get their boxes](outputs/walkthrough/detector_steps.jpg)
+
+- **YOLOv8n:**
+  1. The image is letterboxed to 640×640.
+  2. One pass of the neural network outputs **8400 candidate boxes**. Each has 4 numbers for the box and 80 class scores.
+  3. 173 have a "person" score ≥ 0.25.
+  4. **Non-maximum suppression** deletes every box that overlaps a better one by more than 45%.
+  5. 20 boxes remain, so YOLO's answer is 20.
+- **HOG + SVM:** slides a 64×128 window over the image at many scales. For each window it measures a histogram of edge directions, and a linear SVM decides "full-body pedestrian or not". It finds 7.
+- **Haar:** slides a window and runs a chain of quick light/dark rectangle tests tuned to frontal faces. It finds 0, because the camera looks down on the tops of heads.
+
+Reproduce: `python scripts/make_walkthrough.py` (any test image with `--image NAME.jpg`).
+
+### What each model outputs
+
+The panels are not hand-picked. Images are grouped into bands by true count:
+1–15, 15–30, 30–60 and 60+ people. In each band, the panel shows the image
+with the median true count. Every panel is laid out the same way:
+
+1. Ground truth (red dot = one annotated head)
+2. Ours (heatmap + quadtree regions)
+3. YOLOv8n boxes
+4. HOG boxes
+5. Haar face boxes
+
+| Crowd size | Image | True | **Ours** | YOLOv8n | HOG + SVM | Haar |
+|---|---|---:|---:|---:|---:|---:|
+| 1–15 | `Beijing_BRT__2-20170505101410.jpg` | 11 | 24.7 | **9** | 2 | 0 |
+| 15–30 | `FDST__82__041.jpg` | 23 | **24.1** | 21 | 5 | 1 |
+| 30–60 | `Mall__seq_000895.jpg` | 36 | **32.3** | 20 | 7 | 0 |
+| 60+ | `ShanghaiTech_B__IMG_205.jpg` | 103 | **110.4** | 19 | 1 | 0 |
+
+**60+ people.** YOLO boxes 19 of 103 people. HOG and Haar find almost none.
+Ours is off by 7.
+
+![60+ people](outputs/showcase/showcase_60plus.jpg)
+
+**30–60 people.**
+
+![30-60 people](outputs/showcase/showcase_30-60.jpg)
+
+**15–30 people.**
+
+![15-30 people](outputs/showcase/showcase_15-30.jpg)
+
+**1–15 people.** Here YOLO wins: 9 against a true 11. Ours over-counts
+(24.7). This is the sparse-scene weakness reported above: when there are few
+people, the model over-counts.
+
+![1-15 people](outputs/showcase/showcase_1-15.jpg)
+
+### More examples: three test images from each dataset
+
+These aren't hand-picked either. In each dataset, the images are sorted by
+true count, and the images at the 25th ("quieter"), 50th ("typical") and 75th
+("busier") percentile are used. Each image has the same five tiles: truth, ours,
+YOLOv8n, HOG, Haar. The true count is in the first tile.
+
+| Dataset | Position | Image | True | Ours | YOLOv8n | HOG + SVM | Haar |
+|---|---|---|---:|---:|---:|---:|---:|
+| Beijing_BRT | quieter | `Beijing_BRT__2-20170505100719.jpg` | 9 | 12.6 | 7 | 2 | 5 |
+| Beijing_BRT | typical | `Beijing_BRT__2-20170505101344.jpg` | 10 | 18.7 | 6 | 5 | 3 |
+| Beijing_BRT | busier | `Beijing_BRT__1-20160620091411.jpg` | 14 | 16.4 | 4 | 4 | 2 |
+| FDST | quieter | `FDST__33__106.jpg` | 17 | 20.7 | 8 | 1 | 0 |
+| FDST | typical | `FDST__16__020.jpg` | 20 | 20.9 | 20 | 0 | 0 |
+| FDST | busier | `FDST__72__106.jpg` | 35 | 31.6 | 20 | 2 | 0 |
+| Mall | quieter | `Mall__seq_001878.jpg` | 26 | 26.1 | 14 | 3 | 0 |
+| Mall | typical | `Mall__seq_001620.jpg` | 30 | 30.3 | 18 | 3 | 2 |
+| Mall | busier | `Mall__seq_001913.jpg` | 35 | 35.2 | 20 | 6 | 1 |
+| ShanghaiTech_B | quieter | `ShanghaiTech_B__IMG_236.jpg` | 37 | 40.2 | 23 | 6 | 1 |
+| ShanghaiTech_B | typical | `ShanghaiTech_B__IMG_345.jpg` | 77 | 71.8 | 22 | 10 | 2 |
+| ShanghaiTech_B | busier | `ShanghaiTech_B__IMG_317.jpg` | 108 | 122.9 | 18 | 4 | 5 |
+
+Read honestly:
+- On **Mall** and **ShanghaiTech B**, ours is close and the detectors fall far
+  short. YOLO finds 22 of 77 and 18 of 108.
+- On the sparse **Beijing-BRT** bus stops (9–14 people), YOLO is as good or
+  better, and ours over-counts.
+- On FDST "typical", YOLO is exact (20) and ours is 20.9.
+
+![Mall quieter](outputs/showcase/gallery/Mall_quieter.jpg)
+![Mall typical](outputs/showcase/gallery/Mall_typical.jpg)
+![Mall busier](outputs/showcase/gallery/Mall_busier.jpg)
+
+![FDST quieter](outputs/showcase/gallery/FDST_quieter.jpg)
+![FDST typical](outputs/showcase/gallery/FDST_typical.jpg)
+![FDST busier](outputs/showcase/gallery/FDST_busier.jpg)
+
+![ShanghaiTech_B quieter](outputs/showcase/gallery/ShanghaiTech_B_quieter.jpg)
+![ShanghaiTech_B typical](outputs/showcase/gallery/ShanghaiTech_B_typical.jpg)
+![ShanghaiTech_B busier](outputs/showcase/gallery/ShanghaiTech_B_busier.jpg)
+
+![Beijing_BRT quieter](outputs/showcase/gallery/Beijing_BRT_quieter.jpg)
+![Beijing_BRT typical](outputs/showcase/gallery/Beijing_BRT_typical.jpg)
+![Beijing_BRT busier](outputs/showcase/gallery/Beijing_BRT_busier.jpg)
+
+### Why a person is counted once, even though regions cut through bodies
+
+![Regions, head dots and per-region predictions](outputs/showcase/regions_and_head_dots.jpg)
+
+Each head is labelled with **one dot**, and the regions never overlap, so each
+dot falls in exactly one region. For training, a region's label is the number
+of dots inside it. A region that holds only legs or a torso therefore has
+label 0, and the forest learns that "legs-like texture without heads" adds
+little. When predicting, the forest outputs fractions (0.3, 1.8, 5.4), and the
+fractions across the regions add up to the frame total. On this test image
+(`FDST__17__039.jpg`) there are 34 dots in 52 regions, the region labels sum
+to exactly 34, and the predictions sum to 30.9.
+
+Reproduce everything in this section (a few minutes):
+
+```powershell
+python scripts/make_showcase.py
+```
+
+```powershell
+python scripts/make_walkthrough.py
+```
+
 ## How it works, in six lines
 
 1. Resize to a fixed 640 px working width, then compute every cue map once:
@@ -130,6 +309,8 @@ count is *detected frontal faces*, not everyone present.
 | `scripts/train.py` | trains the fusion regressor (`--real` for real data, else synthetic) |
 | `scripts/benchmark.py` | baselines, ablations, adaptive-vs-grid controls |
 | `scripts/compare_methods.py` | **the three-way comparison** |
+| `scripts/make_showcase.py` | per-image table and side-by-side outputs of all five models on labelled test images |
+| `scripts/make_walkthrough.py` | step-by-step pictures: our 12 stages, and how YOLO / HOG / Haar get their boxes |
 | `scripts/run_image.py` | heatmap, quadtree overlay, adaptive-vs-grid panel, 3D surface |
 | `scripts/run_video.py` | live video path with MOG2 foreground and per-frame error |
 | `scripts/make_figures.py` | report figures |
