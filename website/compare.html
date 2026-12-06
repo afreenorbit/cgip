@@ -5,21 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101a22">
   <meta name="description" content="Compare head annotations and the visual outputs of five crowd-counting models on 150 held-out images.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <title>Compare models — CrowdQ</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="comparison.css">
   <link rel="stylesheet" href="compare-page.css">
+  <link rel="stylesheet" href="icons.css">
+  <link rel="stylesheet" href="polish.css">
   <script src="compare.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="index.html#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>CROWD<span class="accent">Q</span></span></a>
     <nav aria-label="Main navigation"><a href="index.html#results">Results</a><a href="steps.html">Steps</a><a href="compare.html" aria-current="page">Compare</a><a href="index.html#explore">Explore images</a><a href="index.html#about">About</a></nav>
-    <a class="header-link" href="https://github.com/afreenorbit/cgip" target="_blank" rel="noreferrer">View source <span aria-hidden="true">↗</span></a>
+    <a class="header-link" href="https://github.com/afreenorbit/cgip" target="_blank" rel="noreferrer"><i class="hgi-stroke hgi-github" aria-hidden="true"></i> View source</a>
   </header>
   <main>
     <section class="compare-hero wrap">
-      <p class="kicker">SAME IMAGE / EVERY METHOD</p>
+      <p class="kicker"><i class="hgi-stroke hgi-git-compare" aria-hidden="true"></i> SAME IMAGE / EVERY METHOD</p>
       <h1>What did each model <em>actually see?</em></h1>
       <p>Select a held-out test image. The first view marks every annotated head with a <span class="red-dot"></span> red dot. The next views show the density regions or detection boxes each method produced on that same image.</p>
       <div class="compare-key"><span><i class="key-dot"></i> Red dots = annotated heads</span><span><i class="key-region"></i> Coloured regions = estimated density</span><span><i class="key-box"></i> Blue boxes = detections</span></div>

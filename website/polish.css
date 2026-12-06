@@ -1,0 +1,70 @@
+/* Shared finish for the three pages. The data and image layouts stay in their page styles. */
+body{background:#fcfefe;overflow-x:clip}
+html,body{overflow-x:clip}
+::selection{background:#a7eee4;color:#10232b}
+:focus-visible{outline:3px solid #22bda9;outline-offset:4px}
+.site-header{background:rgba(255,255,255,.94);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 8px 30px rgba(19,54,61,.045)}
+.site-header nav a{color:#41535b;transition:color .2s}
+.site-header nav a:hover,.site-header nav a[aria-current=page]{color:#0d9689}
+.header-link{border:1px solid #dbe8e9;border-radius:8px;padding:8px 12px;display:inline-flex;align-items:center;gap:8px;background:#f7fbfb;transition:background .2s,border-color .2s}
+.header-link:hover{background:#eaf9f6;border-color:#a6dcd3}
+.header-link .hgi-stroke{font-size:17px}
+.brand-mark{width:27px;height:27px;background:#10232b;border-radius:8px;grid-template-columns:repeat(2,5px);grid-template-rows:repeat(2,5px);gap:4px;align-content:center;justify-content:center;vertical-align:-6px;margin-right:9px}
+.brand-mark i{width:5px;height:5px;background:#5ce2d2}
+.brand-mark i:nth-child(2){opacity:.58}.brand-mark i:nth-child(3){opacity:.76}
+.brand{letter-spacing:-.07em}
+.kicker .hgi-stroke,.featured-heading .hgi-stroke{font-size:17px;vertical-align:-3px;margin-right:5px}
+.hero,.steps-hero,.compare-hero{position:relative;isolation:isolate}
+.hero::before,.steps-hero::before,.compare-hero::before{content:"";position:absolute;inset:0 -6vw 10% -6vw;z-index:-1;pointer-events:none;background:radial-gradient(circle at 72% 30%,rgba(89,222,208,.15),transparent 31%),radial-gradient(circle at 8% 85%,rgba(80,165,212,.06),transparent 35%)}
+.hero::after{content:"";position:absolute;z-index:-1;right:-4vw;top:8%;width:220px;height:220px;opacity:.32;pointer-events:none;background-image:radial-gradient(#55cbbc 1.4px,transparent 1.4px);background-size:18px 18px;mask-image:radial-gradient(circle,#000,transparent 72%)}
+.hero h1,.steps-hero h1,.compare-hero h1{letter-spacing:-.073em}
+h1 em{background:linear-gradient(100deg,#08a995,#39c2b3 58%,#148c8f);background-clip:text;-webkit-background-clip:text;color:transparent}
+.button{border-radius:10px;box-shadow:0 7px 18px rgba(17,44,49,.075);transition:transform .2s,box-shadow .2s,background .2s;gap:9px}
+.button:hover{box-shadow:0 12px 25px rgba(17,44,49,.14)}
+.button .hgi-stroke,.text-link .hgi-stroke,.scroll-cue .hgi-stroke{font-size:19px;vertical-align:-3px}
+.button.primary{background:#10232b;border-color:#10232b}
+.button.primary:hover{background:#18414a}
+.button.ghost:hover{background:#ebf8f5}
+.hero-visual{border:5px solid #fff;border-radius:16px;box-shadow:0 30px 75px rgba(13,36,44,.2),0 0 0 1px #dce9e9}
+.hero-visual figcaption{padding:19px 22px}
+.metrics-band{background:linear-gradient(115deg,#10232b,#173841 72%,#134d4c)}
+.metric-grid>div{position:relative;padding-top:39px;padding-bottom:31px}
+.metric-icon{position:absolute;top:16px;right:24px;color:#75ddcf;font-size:23px;opacity:.74}
+.metric-grid strong{color:#74e4d5}
+.section-heading h2,.about-section h2{letter-spacing:-.064em}
+.kicker{color:#128d81}
+.chart-panel,.featured-compare,.table-scroll,.about-section img{border-radius:14px;box-shadow:0 14px 45px rgba(24,61,67,.055)}
+.story-line{transition:background .2s,padding .2s}
+.story-line:hover{background:#f1faf8;padding-left:10px}
+.process-grid article{position:relative;min-height:245px;background:linear-gradient(148deg,#f9fdfd,#edf8f6);border:1px solid #dcebea;border-top:3px solid #4dd0c0;border-radius:11px;box-shadow:0 12px 32px rgba(18,71,75,.05);transition:transform .25s,box-shadow .25s}
+.process-grid article:hover{transform:translateY(-5px);box-shadow:0 19px 42px rgba(18,71,75,.1)}
+.process-icon{display:grid;place-items:center;width:42px;height:42px;color:#0d9d8d;background:#dff6f1;border:1px solid #c5eae2;border-radius:11px;font-size:22px;margin-bottom:16px}
+.process-grid article h3{margin-top:18px}
+.walkthrough img{border-radius:12px;box-shadow:0 20px 44px rgba(19,55,61,.11)}
+.featured-compare{border-radius:15px}
+.comparison-view,.image-card,.compare-card{border-radius:11px;transition:transform .2s,box-shadow .2s}
+.comparison-view:hover,.compare-card:hover{transform:translateY(-3px);box-shadow:0 15px 32px rgba(19,54,61,.12)}
+.model-frame{background:#e6f2f0}
+.explore-section,.compare-workspace{background:linear-gradient(180deg,#f2f8f8,#eaf4f2)}
+.explore-controls select,.explore-controls input,.compare-toolbar select{border-radius:8px;box-shadow:0 3px 10px rgba(17,50,55,.035)}
+.explore-controls select:focus,.explore-controls input:focus,.compare-toolbar select:focus{border-color:#26bbaa;outline:3px solid #b8eee4;outline-offset:1px}
+.image-card{border-color:#d5e4e3}
+.image-card:hover{box-shadow:0 18px 38px rgba(22,62,68,.16)}
+.about-links a{border-bottom:0;background:#edf8f5;border-radius:7px;padding:8px 11px;color:#167c76}
+.about-links a:hover{background:#d9f2ec}
+.compare-toolbar{border-radius:13px;box-shadow:0 12px 34px rgba(22,62,68,.055)}
+.compare-card{border-radius:13px}
+.compare-card.truth-card{box-shadow:inset 0 3px 0 #e9484e,0 10px 28px rgba(18,53,62,.045)}
+.compare-card-heading{display:flex;align-items:center;gap:13px}
+.model-icon{width:42px;height:42px;display:grid;place-items:center;flex:none;border-radius:10px;color:#0b9284;background:#e7f8f3;font-size:22px}
+.truth-card .model-icon{background:#fff0f0;color:#d82b38}
+.truth-card .compare-card-head strong{color:#dc3e44}
+.steps-hero{background:transparent}
+.timeline-section{background:radial-gradient(circle at 4% 15%,rgba(46,146,144,.12),transparent 28%),#102029}
+.stage-image{border-radius:11px;box-shadow:0 28px 65px rgba(0,8,12,.55),0 0 0 4px rgba(255,255,255,.04)}
+.timeline-step.active::before{box-shadow:0 0 0 8px rgba(89,224,210,.13),0 0 23px rgba(89,224,210,.5)}
+.steps-truth strong{color:#17363a}
+footer{background:#0e2028}
+@media(max-width:980px){.metric-grid>div{padding-right:48px}.metric-icon{right:18px}.process-grid article{min-height:0}}
+@media(max-width:650px){.hero::after{display:none}.metric-grid>div{padding-top:40px}.metric-icon{font-size:19px;top:15px;right:12px}.metric-grid strong{font-size:33px}.hero-visual{border-width:3px}.process-grid article{padding:24px}.header-link{display:none}.site-header nav a{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.process-grid article,.comparison-view,.compare-card,.story-line{transition:none}}

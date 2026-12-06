@@ -15,3 +15,7 @@ python scripts/build_website_comparisons.py
 ```
 
 The [Steps page](steps.html) uses the saved 12-stage walkthrough in `outputs/walkthrough/ours_steps.jpg`. The [Compare page](compare.html) shows red head dots and the visual output of both CrowdQ variants and all three detector baselines for any held-out image.
+
+The site bundles Hugeicons Free Stroke Rounded as a local WOFF2 font. Its MIT notice is in `assets/HUGEICONS-LICENSE.txt`.
+
+The site uses a local copy of the free Hugeicons Stroke Rounded font for its UI icons. Its MIT license is in `assets/HUGEICONS-LICENSE.txt`; the favicon is `favicon.svg`.
