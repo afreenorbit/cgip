@@ -13,6 +13,9 @@ html,body{overflow-x:clip}
 .brand-mark i{width:5px;height:5px;background:#5ce2d2}
 .brand-mark i:nth-child(2){opacity:.58}.brand-mark i:nth-child(3){opacity:.76}
 .brand{letter-spacing:-.07em}
+.site-header .brand{display:inline-flex;align-items:center;gap:9px;line-height:1;flex:none}
+.site-header .brand-mark{display:grid;flex:none;margin-right:0;vertical-align:initial}
+.site-header .brand>span:last-child{display:block;line-height:1}
 .kicker .hgi-stroke,.featured-heading .hgi-stroke{font-size:17px;vertical-align:-3px;margin-right:5px}
 .hero,.steps-hero,.compare-hero{position:relative;isolation:isolate}
 .hero::before,.steps-hero::before,.compare-hero::before{content:"";position:absolute;inset:0 -6vw 10% -6vw;z-index:-1;pointer-events:none;background:radial-gradient(circle at 72% 30%,rgba(89,222,208,.15),transparent 31%),radial-gradient(circle at 8% 85%,rgba(80,165,212,.06),transparent 35%)}
